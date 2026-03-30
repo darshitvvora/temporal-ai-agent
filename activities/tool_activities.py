@@ -174,6 +174,37 @@ class ToolActivities:
         # Remove any leading/trailing whitespace
         response_content = response_content.strip()
 
+        # Extract only the JSON object/array, discarding any trailing extra data
+        for start_char, end_char in [('{', '}'), ('[', ']')]:
+            start = response_content.find(start_char)
+            if start != -1:
+                # Walk from end to find matching closing bracket
+                depth = 0
+                in_string = False
+                escape_next = False
+                end = -1
+                for i, ch in enumerate(response_content[start:], start):
+                    if escape_next:
+                        escape_next = False
+                        continue
+                    if ch == '\\' and in_string:
+                        escape_next = True
+                        continue
+                    if ch == '"':
+                        in_string = not in_string
+                        continue
+                    if in_string:
+                        continue
+                    if ch == start_char:
+                        depth += 1
+                    elif ch == end_char:
+                        depth -= 1
+                        if depth == 0:
+                            end = i
+                            break
+                if end != -1:
+                    return response_content[start:end + 1]
+
         return response_content
 
     @activity.defn

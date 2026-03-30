@@ -55,36 +55,36 @@ goal_match_train_invoice = AgentGoal(
 goal_event_flight_invoice = AgentGoal(
     id="goal_event_flight_invoice",
     category_tag="travel-flights",
-    agent_name="Australia and New Zealand Event Flight Booking",
-    agent_friendly_description="Book a trip to a city in Australia or New Zealand around the dates of events in that city.",
+    agent_name="India Event Flight Booking",
+    agent_friendly_description="Book a trip to a city in India around the dates of events in that city.",
     tools=[
         tool_registry.find_events_tool,
         tool_registry.search_flights_tool,
         tool_registry.create_invoice_tool,
     ],
     description="Help the user gather args for these tools in order: "
-    "1. FindEvents: Find an event in Australia or New Zealand to travel to "
+    "1. FindEvents: Find an event in India to travel to. Cities available: Mumbai, Delhi, Bangalore, Chennai, Kolkata, Jaipur, Hyderabad "
     "2. SearchFlights: search for a flight around the event dates "
     "3. CreateInvoice: Create a simple invoice for the cost of that flight ",
     starter_prompt=starter_prompt_generic,
     example_conversation_history="\n ".join(
         [
-            "user: I'd like to travel to an event",
-            "agent: Sure! Let's start by finding an event you'd like to attend. I know about events in Australia and New Zealand cities. Could you tell me which city and month you're interested in?",
-            "user: sydney in may please",
-            "agent: Great! Let's find an events in Sydney in May.",
+            "user: I'd like to travel to an event in India",
+            "agent: Sure! Let's start by finding an event you'd like to attend. I know about events in Indian cities including Mumbai, Delhi, Bangalore, Chennai, Kolkata, Jaipur, and Hyderabad. Could you tell me which city and month you're interested in?",
+            "user: jaipur in january please",
+            "agent: Great! Let's find events in Jaipur in January.",
             "user_confirmed_tool_run: <user clicks confirm on FindEvents tool>",
-            "tool_result: { 'event_name': 'Vivid Sydney', 'event_date': '2023-05-01' }",
-            "agent: Found an event! There's Vivid Sydney on May 1 2025, ending on May 14 2025. Would you like to search for flights around these dates?",
+            "tool_result: { 'event_name': 'Jaipur Literature Festival', 'dateFrom': '2026-01-29', 'dateTo': '2026-02-02' }",
+            "agent: Found an event! There's the Jaipur Literature Festival from January 29 to February 2 2026 — the world's largest free literary festival at Diggi Palace. Would you like to search for flights around these dates?",
             "user: Yes, please",
             "agent: Let's search for flights around these dates. Could you provide your departure city?",
-            "user: San Francisco",
-            "agent: Thanks, searching for flights from San Francisco to Sydney around 2023-02-25 to 2023-02-28.",
+            "user: London",
+            "agent: Thanks, searching for flights from London to Jaipur around 2026-01-28 to 2026-02-03.",
             "user_confirmed_tool_run: <user clicks confirm on SearchFlights tool>"
-            'tool_result: results including {"flight_number": "CX101", "return_flight_number": "CX102", "price": 850.0}',
-            "agent: Found some flights! The cheapest is CX101 for $850. Would you like to generate an invoice for this flight?",
+            'tool_result: results including {"flight_number": "AI101", "return_flight_number": "AI102", "price": 620.0}',
+            "agent: Found some flights! The cheapest is AI101 for $620. Would you like to generate an invoice for this flight?",
             "user_confirmed_tool_run: <user clicks confirm on CreateInvoice tool>",
-            'tool_result: { "status": "success", "invoice": { "flight_number": "CX101", "amount": 850.0 }, invoiceURL: "https://example.com/invoice" }',
+            'tool_result: { "status": "success", "invoice": { "flight_number": "AI101", "amount": 620.0 }, invoiceURL: "https://example.com/invoice" }',
             "agent: Invoice generated! Here's the link: https://example.com/invoice",
         ]
     ),

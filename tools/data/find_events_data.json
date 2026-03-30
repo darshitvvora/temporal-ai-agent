@@ -1,1378 +1,880 @@
 {
-    "Melbourne": [
+    "Mumbai": [
       {
-        "eventName": "Australian Open",
-        "dateFrom": "2025-01-13",
-        "dateTo": "2025-01-26",
-        "description": "A two-week Grand Slam tennis tournament featuring the world's top players, accompanied by various entertainment options including live music and family-friendly activities."
+        "eventName": "Kala Ghoda Arts Festival",
+        "dateFrom": "2025-02-01",
+        "dateTo": "2025-02-09",
+        "description": "One of Asia's largest multidisciplinary arts festivals held in the heritage precinct of Kala Ghoda, featuring visual arts, music, theatre, dance, literature, and food."
       },
       {
-        "eventName": "Melbourne International Comedy Festival",
-        "dateFrom": "2025-03-26",
-        "dateTo": "2025-04-20",
-        "description": "One of the world's largest comedy festivals, showcasing stand-up, cabaret, theatre, and street performances across numerous city venues."
+        "eventName": "Bandra Festival",
+        "dateFrom": "2025-09-20",
+        "dateTo": "2025-09-22",
+        "description": "A community street festival in the suburb of Bandra celebrating the diversity and culture of the neighbourhood with music, food, and art."
       },
       {
-        "eventName": "Melbourne International Film Festival (MIFF)",
-        "dateFrom": "2025-08-07",
-        "dateTo": "2025-08-23",
-        "description": "Established in 1952, MIFF presents a diverse selection of Australian and international films, including features, documentaries, and shorts."
+        "eventName": "Mumbai Film Festival (MAMI)",
+        "dateFrom": "2025-10-20",
+        "dateTo": "2025-10-27",
+        "description": "The Mumbai Academy of Moving Image presents one of India's premier film festivals showcasing the best of Indian and international cinema."
       },
       {
-        "eventName": "Melbourne Fringe Festival",
-        "dateFrom": "2025-09-17",
-        "dateTo": "2025-10-04",
-        "description": "An open-access arts festival featuring a wide array of art forms such as theatre, comedy, music, and digital art across various venues."
+        "eventName": "Lollapalooza India",
+        "dateFrom": "2025-01-31",
+        "dateTo": "2025-02-01",
+        "description": "India's edition of the iconic global music festival at Mahalaxmi Racecourse, featuring top international and Indian artists across multiple stages."
       },
       {
-        "eventName": "Moomba Festival",
-        "dateFrom": "2025-03-07",
-        "dateTo": "2025-03-10",
-        "description": "Australia's largest free community festival, celebrated over four days during the Labour Day long weekend, including a parade, live music, fireworks, and the famous Birdman Rally along the Yarra River."
+        "eventName": "Elephanta Festival",
+        "dateFrom": "2025-02-15",
+        "dateTo": "2025-02-16",
+        "description": "A classical music and dance festival held at the Elephanta Caves UNESCO World Heritage Site, celebrating Indian performing arts against a stunning historical backdrop."
       },
       {
-        "eventName": "White Night Melbourne",
-        "dateFrom": "2025-08-22",
-        "dateTo": "2025-08-24",
-        "description": "A dusk-to-dawn arts and cultural festival transforming the city with light installations, projections, music, and performances."
+        "eventName": "Kala Ghoda Arts Festival",
+        "dateFrom": "2026-01-31",
+        "dateTo": "2026-02-08",
+        "description": "The 25th edition of Asia's largest multidisciplinary arts festival in Kala Ghoda's heritage precinct, featuring visual arts, music, theatre, dance, literature, and street food."
       },
       {
-        "eventName": "Melbourne Food and Wine Festival",
-        "dateFrom": "2025-03-19",
-        "dateTo": "2025-03-29",
-        "description": "A celebration of Victoria's culinary scene, featuring food and wine events, masterclasses, and dining experiences."
-      },
-      {
-        "eventName": "Australian Open",
-        "dateFrom": "2026-01-12",
+        "eventName": "Lollapalooza India",
+        "dateFrom": "2026-01-30",
         "dateTo": "2026-02-01",
-        "description": "A two-week Grand Slam tennis tournament featuring the world's top players at Melbourne Park, with entertainment options and family-friendly activities."
+        "description": "India's edition of the global music festival at Mahalaxmi Racecourse, featuring headline international and Indian artists across multiple stages over three days."
       },
       {
-        "eventName": "Moomba Festival",
-        "dateFrom": "2026-03-05",
-        "dateTo": "2026-03-09",
-        "description": "Australia's largest free community festival along the Yarra River, featuring a parade, live music, fireworks, the Birdman Rally, and carnival rides."
+        "eventName": "Mumbai Film Festival (MAMI)",
+        "dateFrom": "2026-10-19",
+        "dateTo": "2026-10-26",
+        "description": "The Mumbai Academy of Moving Image's annual film festival showcasing Indian and international premieres, retrospectives, and special events across the city."
       },
       {
-        "eventName": "Formula 1 Australian Grand Prix",
-        "dateFrom": "2026-03-05",
-        "dateTo": "2026-03-08",
-        "description": "The opening race of the 2026 F1 season at Albert Park Circuit, featuring high-speed racing action and the debut of Cadillac and Audi on the F1 grid."
+        "eventName": "Elephanta Festival",
+        "dateFrom": "2026-02-21",
+        "dateTo": "2026-02-22",
+        "description": "A classical music and dance festival held at the Elephanta Caves UNESCO World Heritage Site on Elephanta Island, celebrating Indian performing arts."
       },
       {
-        "eventName": "Melbourne Food and Wine Festival",
-        "dateFrom": "2026-03-20",
-        "dateTo": "2026-03-29",
-        "description": "A celebration of Victoria's culinary scene, featuring food and wine events, masterclasses, and dining experiences across Melbourne."
+        "eventName": "Narali Purnima",
+        "dateFrom": "2026-08-07",
+        "dateTo": "2026-08-07",
+        "description": "A traditional Maharashtrian festival marking the end of the monsoon fishing ban, with fishermen offering coconuts to the sea and celebrating with music and dance."
       },
       {
-        "eventName": "Melbourne International Comedy Festival",
-        "dateFrom": "2026-03-25",
-        "dateTo": "2026-04-19",
-        "description": "Celebrating its 40th anniversary, one of the world's largest comedy festivals with stand-up, cabaret, theatre, and street performances across numerous venues."
+        "eventName": "Ganesh Chaturthi",
+        "dateFrom": "2026-08-22",
+        "dateTo": "2026-09-01",
+        "description": "Mumbai's most iconic festival, a 10-day celebration of Lord Ganesha with elaborate public idols, cultural programmes, and the grand Ganesh Visarjan procession to the sea."
       },
       {
-        "eventName": "Rising Festival",
-        "dateFrom": "2026-06-03",
-        "dateTo": "2026-06-14",
-        "description": "A major arts and culture festival featuring the Australian Dance Biennial, immersive performances, and cutting-edge contemporary art across Melbourne."
+        "eventName": "Mumbai Craft Beer Festival",
+        "dateFrom": "2026-04-11",
+        "dateTo": "2026-04-12",
+        "description": "One of India's premier craft beer festivals at MMRDA Grounds, BKC, featuring 50+ breweries, live music, and street food."
       },
       {
-        "eventName": "Firelight Festival",
-        "dateFrom": "2026-06-18",
-        "dateTo": "2026-06-20",
-        "description": "A spectacular winter festival at Malthouse Theatre featuring fire installations, laser shows, live music, and fire twirlers."
-      },
-      {
-        "eventName": "Melbourne International Film Festival (MIFF)",
-        "dateFrom": "2026-08-06",
-        "dateTo": "2026-08-23",
-        "description": "The 74th annual MIFF presents a diverse selection of Australian and international films, including Academy Award-qualifying shorts."
-      },
-      {
-        "eventName": "Now or Never Festival",
-        "dateFrom": "2026-08-14",
-        "dateTo": "2026-08-23",
-        "description": "A multi-sensory festival featuring immersive experiences across art, sound, and technology in various Melbourne venues."
-      },
-      {
-        "eventName": "White Night Melbourne",
-        "dateFrom": "2026-08-21",
-        "dateTo": "2026-08-23",
-        "description": "A dusk-to-dawn arts and cultural festival transforming the city with light installations, projections, music, and performances."
-      },
-      {
-        "eventName": "Melbourne Fringe Festival",
-        "dateFrom": "2026-09-29",
-        "dateTo": "2026-10-18",
-        "description": "Celebrating 44 years, Melbourne Fringe features three weeks of comedy, cabaret, theatre, music, and digital art across various venues."
-      },
-      {
-        "eventName": "Melbourne Cup Carnival",
-        "dateFrom": "2026-10-31",
-        "dateTo": "2026-11-07",
-        "description": "The Spring Racing Carnival at Flemington Racecourse featuring Derby Day, Melbourne Cup, Oaks Day, and Stakes Day."
-      },
-      {
-        "eventName": "Tomorrowland CORE Festival",
-        "dateFrom": "2026-11-28",
-        "dateTo": "2026-11-28",
-        "description": "A major electronic music festival bringing the iconic Tomorrowland experience to Melbourne."
-      },
-      {
-        "eventName": "Australian Open",
-        "dateFrom": "2027-01-11",
-        "dateTo": "2027-01-31",
-        "description": "A two-week Grand Slam tennis tournament featuring the world's top players at Melbourne Park, with entertainment options and family-friendly activities."
-      },
-      {
-        "eventName": "Moomba Festival",
-        "dateFrom": "2027-03-04",
-        "dateTo": "2027-03-08",
-        "description": "Australia's largest free community festival along the Yarra River, featuring a parade, live music, fireworks, the Birdman Rally, and carnival rides."
-      },
-      {
-        "eventName": "Formula 1 Australian Grand Prix",
-        "dateFrom": "2027-03-04",
-        "dateTo": "2027-03-07",
-        "description": "The Formula 1 Australian Grand Prix at Albert Park Circuit, featuring high-speed racing action with top teams and drivers."
-      },
-      {
-        "eventName": "Melbourne Food and Wine Festival",
-        "dateFrom": "2027-03-19",
-        "dateTo": "2027-03-28",
-        "description": "A celebration of Victoria's culinary scene, featuring food and wine events, masterclasses, and dining experiences across Melbourne."
-      },
-      {
-        "eventName": "Melbourne International Comedy Festival",
-        "dateFrom": "2027-03-24",
-        "dateTo": "2027-04-18",
-        "description": "One of the world's largest comedy festivals with stand-up, cabaret, theatre, and street performances across numerous venues."
-      },
-      {
-        "eventName": "Rising Festival",
-        "dateFrom": "2027-06-02",
-        "dateTo": "2027-06-13",
-        "description": "A major arts and culture festival featuring immersive performances and cutting-edge contemporary art across Melbourne."
-      },
-      {
-        "eventName": "Firelight Festival",
-        "dateFrom": "2027-06-17",
-        "dateTo": "2027-06-19",
-        "description": "A spectacular winter festival at Malthouse Theatre featuring fire installations, laser shows, live music, and fire twirlers."
-      },
-      {
-        "eventName": "Melbourne International Film Festival (MIFF)",
-        "dateFrom": "2027-08-05",
-        "dateTo": "2027-08-22",
-        "description": "The 75th annual MIFF presents a diverse selection of Australian and international films, including Academy Award-qualifying shorts."
-      },
-      {
-        "eventName": "Now or Never Festival",
-        "dateFrom": "2027-08-13",
-        "dateTo": "2027-08-22",
-        "description": "A multi-sensory festival featuring immersive experiences across art, sound, and technology in various Melbourne venues."
-      },
-      {
-        "eventName": "White Night Melbourne",
-        "dateFrom": "2027-08-20",
-        "dateTo": "2027-08-22",
-        "description": "A dusk-to-dawn arts and cultural festival transforming the city with light installations, projections, music, and performances."
-      },
-      {
-        "eventName": "Melbourne Fringe Festival",
-        "dateFrom": "2027-09-28",
-        "dateTo": "2027-10-17",
-        "description": "Melbourne Fringe features three weeks of comedy, cabaret, theatre, music, and digital art across various venues."
-      },
-      {
-        "eventName": "Melbourne Cup Carnival",
-        "dateFrom": "2027-10-30",
-        "dateTo": "2027-11-06",
-        "description": "The Spring Racing Carnival at Flemington Racecourse featuring Derby Day, Melbourne Cup, Oaks Day, and Stakes Day."
-      },
-      {
-        "eventName": "British and Irish Lions Rugby",
-        "dateFrom": "2026-07-22",
-        "dateTo": "2026-07-26",
-        "description": "The British and Irish Lions tour matches in Melbourne, featuring games against the Melbourne Rebels and the Wallabies at the MCG."
-      },
-      {
-        "eventName": "Boxing Day Test",
-        "dateFrom": "2026-12-26",
-        "dateTo": "2026-12-30",
-        "description": "The iconic Boxing Day Test match at the MCG, part of the NRMA Insurance Ashes series featuring Australia vs England."
-      },
-      {
-        "eventName": "Melbourne Royal Show",
+        "eventName": "Bandra Festival",
         "dateFrom": "2026-09-19",
-        "dateTo": "2026-09-29",
-        "description": "Victoria's largest annual community event featuring agricultural displays, carnival rides, showbags, and entertainment at Melbourne Showgrounds."
+        "dateTo": "2026-09-21",
+        "description": "A beloved community street festival in Bandra celebrating the neighbourhood's diversity with live music, art installations, and food stalls."
       },
       {
-        "eventName": "British and Irish Lions Rugby",
-        "dateFrom": "2027-07-21",
-        "dateTo": "2027-07-25",
-        "description": "The British and Irish Lions tour matches in Melbourne, featuring games against local teams and the Wallabies."
+        "eventName": "Prithvi Theatre Festival",
+        "dateFrom": "2026-11-05",
+        "dateTo": "2026-11-20",
+        "description": "An annual celebration of theatre at the iconic Prithvi Theatre in Juhu, showcasing the best of Hindi, Marathi, and English stage productions."
       },
       {
-        "eventName": "Boxing Day Test",
-        "dateFrom": "2027-12-26",
-        "dateTo": "2027-12-30",
-        "description": "The iconic Boxing Day Test match at the MCG featuring international cricket action."
-      },
-      {
-        "eventName": "Melbourne Royal Show",
-        "dateFrom": "2027-09-18",
-        "dateTo": "2027-09-28",
-        "description": "Victoria's largest annual community event featuring agricultural displays, carnival rides, showbags, and entertainment at Melbourne Showgrounds."
-      },
-      {
-        "eventName": "Melbourne Knowledge Week",
-        "dateFrom": "2026-05-04",
-        "dateTo": "2026-05-10",
-        "description": "A week of innovation, ideas, and inspiration featuring talks, workshops, and events exploring technology, science, and creativity."
-      },
-      {
-        "eventName": "Melbourne Knowledge Week",
-        "dateFrom": "2027-05-03",
-        "dateTo": "2027-05-09",
-        "description": "A week of innovation, ideas, and inspiration featuring talks, workshops, and events exploring technology, science, and creativity."
-      },
-      {
-        "eventName": "Melbourne Design Week",
-        "dateFrom": "2026-05-15",
-        "dateTo": "2026-05-24",
-        "description": "Australia's leading annual design event featuring exhibitions, talks, workshops, and open studios across Melbourne."
-      },
-      {
-        "eventName": "Melbourne Design Week",
-        "dateFrom": "2027-05-14",
-        "dateTo": "2027-05-23",
-        "description": "Australia's leading annual design event featuring exhibitions, talks, workshops, and open studios across Melbourne."
-      },
-      {
-        "eventName": "Melbourne Fashion Week",
-        "dateFrom": "2027-02-28",
-        "dateTo": "2027-03-06",
-        "description": "A celebration of Melbourne's fashion industry with runway shows, designer showcases, and style events across the city."
-      }
-    ],
-    "Sydney": [
-      {
-        "eventName": "Sydney Gay and Lesbian Mardi Gras",
-        "dateFrom": "2025-02-14",
-        "dateTo": "2025-03-01",
-        "description": "One of the largest LGBTQ+ festivals globally, featuring a vibrant parade, parties, and cultural events celebrating diversity and inclusion."
-      },
-      {
-        "eventName": "Vivid Sydney",
-        "dateFrom": "2025-05-22",
-        "dateTo": "2025-06-13",
-        "description": "An annual festival of light, music, and ideas, transforming the city with mesmerizing light installations and projections."
-      },
-      {
-        "eventName": "Sydney Festival",
-        "dateFrom": "2025-01-08",
-        "dateTo": "2025-01-26",
-        "description": "A major arts festival presenting a diverse program of theatre, dance, music, and visual arts across the city."
-      },
-      {
-        "eventName": "Sculpture by the Sea, Bondi",
-        "dateFrom": "2025-10-23",
-        "dateTo": "2025-11-09",
-        "description": "An outdoor sculpture exhibition along the Bondi to Tamarama coastal walk, showcasing works by Australian and international artists."
-      },
-      {
-        "eventName": "Sydney Writers' Festival",
-        "dateFrom": "2025-04-27",
-        "dateTo": "2025-05-03",
-        "description": "An annual literary festival featuring talks, panel discussions, and workshops with acclaimed authors and thinkers."
-      },
-      {
-        "eventName": "Sydney Film Festival",
-        "dateFrom": "2025-06-04",
-        "dateTo": "2025-06-15",
-        "description": "One of the longest-running film festivals in the world, showcasing a diverse selection of local and international films."
-      },
-      {
-        "eventName": "Sydney Festival",
-        "dateFrom": "2026-01-08",
-        "dateTo": "2026-01-25",
-        "description": "The 50th edition of Sydney Festival, a citywide celebration of culture with theatre, dance, music, and visual arts across the city."
-      },
-      {
-        "eventName": "Sydney Gay and Lesbian Mardi Gras",
-        "dateFrom": "2026-02-13",
-        "dateTo": "2026-03-01",
-        "description": "The 48th Mardi Gras Festival with theme 'Ecstatica', featuring the iconic parade with 200 floats and 12,000 marchers, Fair Day, film festival, and parties."
-      },
-      {
-        "eventName": "Mardi Gras Film Festival",
-        "dateFrom": "2026-02-12",
-        "dateTo": "2026-02-26",
-        "description": "Queer Screen's 33rd Mardi Gras Film Festival showcasing LGBTQ+ cinema across multiple Sydney venues."
-      },
-      {
-        "eventName": "Sydney Royal Easter Show",
-        "dateFrom": "2026-04-02",
-        "dateTo": "2026-04-13",
-        "description": "Australia's largest annual ticketed event at Sydney Olympic Park, featuring agricultural shows, carnival rides, showbags, and entertainment."
-      },
-      {
-        "eventName": "Sydney Writers' Festival",
-        "dateFrom": "2026-05-18",
-        "dateTo": "2026-05-24",
-        "description": "A major literary festival at Carriageworks and Sydney Town Hall featuring talks, panel discussions, and workshops with acclaimed authors."
-      },
-      {
-        "eventName": "Vivid Sydney",
-        "dateFrom": "2026-05-22",
-        "dateTo": "2026-06-13",
-        "description": "The 16th Vivid Sydney transforms the Harbour City for 23 nights with light installations, music, ideas, and food experiences."
-      },
-      {
-        "eventName": "Sydney Film Festival",
-        "dateFrom": "2026-06-03",
-        "dateTo": "2026-06-14",
-        "description": "The 73rd Sydney Film Festival with a record $200,000 prize pool, showcasing local and international premieres and special events."
-      },
-      {
-        "eventName": "Sculpture by the Sea, Bondi",
-        "dateFrom": "2026-10-16",
-        "dateTo": "2026-11-02",
-        "description": "The world's largest free outdoor sculpture exhibition along the Bondi to Tamarama coastal walk, featuring 100 sculptures by artists from around the world."
-      },
-      {
-        "eventName": "Field Day Festival",
-        "dateFrom": "2026-01-01",
-        "dateTo": "2026-01-01",
-        "description": "New Year's Day music festival featuring top electronic and dance artists including Bag Raiders, The Presets, and Carl Cox."
-      },
-      {
-        "eventName": "Sydney Festival",
-        "dateFrom": "2027-01-07",
-        "dateTo": "2027-01-24",
-        "description": "A major arts festival presenting a diverse program of theatre, dance, music, and visual arts across the city."
-      },
-      {
-        "eventName": "Sydney Gay and Lesbian Mardi Gras",
-        "dateFrom": "2027-02-12",
-        "dateTo": "2027-02-28",
-        "description": "One of the largest LGBTQ+ festivals globally, featuring a vibrant parade, parties, film festival, and cultural events celebrating diversity."
-      },
-      {
-        "eventName": "Sydney Royal Easter Show",
-        "dateFrom": "2027-03-25",
-        "dateTo": "2027-04-05",
-        "description": "Australia's largest annual ticketed event at Sydney Olympic Park, featuring agricultural shows, carnival rides, showbags, and entertainment."
-      },
-      {
-        "eventName": "Sydney Writers' Festival",
-        "dateFrom": "2027-05-17",
-        "dateTo": "2027-05-23",
-        "description": "A major literary festival at Carriageworks and Sydney Town Hall featuring talks, panel discussions, and workshops with acclaimed authors."
-      },
-      {
-        "eventName": "Vivid Sydney",
-        "dateFrom": "2027-05-21",
-        "dateTo": "2027-06-12",
-        "description": "Vivid Sydney transforms the Harbour City for 23 nights with light installations, music, ideas, and food experiences."
-      },
-      {
-        "eventName": "Sydney Film Festival",
-        "dateFrom": "2027-06-02",
-        "dateTo": "2027-06-13",
-        "description": "The 74th Sydney Film Festival showcasing local and international premieres, talks, and special events."
-      },
-      {
-        "eventName": "Sculpture by the Sea, Bondi",
-        "dateFrom": "2027-10-15",
-        "dateTo": "2027-11-01",
-        "description": "The world's largest free outdoor sculpture exhibition along the Bondi to Tamarama coastal walk, featuring sculptures by artists from around the world."
-      },
-      {
-        "eventName": "SMASH! Sydney Manga and Anime Show",
-        "dateFrom": "2026-07-18",
-        "dateTo": "2026-07-19",
-        "description": "Australia's premier Japanese pop culture convention at ICC Sydney Darling Harbour, featuring anime, manga, cosplay, and Japanese entertainment."
-      },
-      {
-        "eventName": "Sydney Science Festival",
-        "dateFrom": "2026-08-08",
-        "dateTo": "2026-08-18",
-        "description": "A ten-day celebration of Australian science coinciding with National Science Week, featuring exhibitions, talks, and hands-on activities."
-      },
-      {
-        "eventName": "Sydney Fringe Festival",
-        "dateFrom": "2026-09-01",
-        "dateTo": "2026-09-30",
-        "description": "A month-long celebration of independent arts with over 400 events across Sydney featuring comedy, theatre, music, and visual arts."
-      },
-      {
-        "eventName": "Sydney New Year's Eve",
+        "eventName": "Mumbai New Year's Eve",
         "dateFrom": "2026-12-31",
         "dateTo": "2026-12-31",
-        "description": "The world-famous Sydney Harbour New Year's Eve fireworks spectacular, featuring two shows and celebrations across the city."
+        "description": "Mumbai's spectacular New Year's Eve celebrations with fireworks, concerts, and parties across Marine Drive, Bandra, and the city's iconic venues."
       },
       {
-        "eventName": "SMASH! Sydney Manga and Anime Show",
-        "dateFrom": "2027-07-17",
-        "dateTo": "2027-07-18",
-        "description": "Australia's premier Japanese pop culture convention at ICC Sydney Darling Harbour, featuring anime, manga, cosplay, and Japanese entertainment."
+        "eventName": "Kala Ghoda Arts Festival",
+        "dateFrom": "2027-01-30",
+        "dateTo": "2027-02-07",
+        "description": "Asia's largest multidisciplinary arts festival in Kala Ghoda's heritage precinct, featuring visual arts, music, theatre, dance, literature, and food."
       },
       {
-        "eventName": "Sydney Science Festival",
-        "dateFrom": "2027-08-07",
-        "dateTo": "2027-08-17",
-        "description": "A ten-day celebration of Australian science coinciding with National Science Week, featuring exhibitions, talks, and hands-on activities."
-      },
-      {
-        "eventName": "Sydney Fringe Festival",
-        "dateFrom": "2027-09-01",
-        "dateTo": "2027-09-30",
-        "description": "A month-long celebration of independent arts with over 400 events across Sydney featuring comedy, theatre, music, and visual arts."
-      },
-      {
-        "eventName": "Sydney New Year's Eve",
-        "dateFrom": "2027-12-31",
-        "dateTo": "2027-12-31",
-        "description": "The world-famous Sydney Harbour New Year's Eve fireworks spectacular, featuring two shows and celebrations across the city."
-      }
-    ],
-    "Auckland": [
-      {
-        "eventName": "Pasifika Festival",
-        "dateFrom": "2025-03-08",
-        "dateTo": "2025-03-09",
-        "description": "The largest Pacific Islands-themed festival globally, celebrating the diverse cultures of the Pacific with traditional cuisine, performances, and arts."
-      },
-      {
-        "eventName": "Auckland Arts Festival",
-        "dateFrom": "2025-03-11",
-        "dateTo": "2025-03-29",
-        "description": "A biennial multi-arts festival showcasing local and international artists in theatre, dance, music, and visual arts."
-      },
-      {
-        "eventName": "Auckland Writers Festival",
-        "dateFrom": "2025-05-13",
-        "dateTo": "2025-05-18",
-        "description": "An annual event bringing together international and local writers for discussions, readings, and workshops."
-      },
-      {
-        "eventName": "Auckland Diwali Festival",
-        "dateFrom": "2025-10-26",
-        "dateTo": "2025-10-27",
-        "description": "A vibrant celebration of Indian culture and the Hindu festival of Diwali, featuring performances, food stalls, and traditional activities."
-      },
-      {
-        "eventName": "Auckland Arts Festival",
-        "dateFrom": "2026-03-05",
-        "dateTo": "2026-03-22",
-        "description": "Te Ahurei Toi o Tamaki Auckland Arts Festival featuring local and international talent across theatre, music, dance, and circus with the Festival Garden and free events."
-      },
-      {
-        "eventName": "Pasifika Festival",
-        "dateFrom": "2026-03-14",
-        "dateTo": "2026-03-15",
-        "description": "The world's largest Pacific Islands cultural festival at Western Springs Park, celebrating 11 Pacific Island nations with performances, food, and arts."
-      },
-      {
-        "eventName": "Pasifika Vibes Festival",
-        "dateFrom": "2026-05-04",
-        "dateTo": "2026-05-04",
-        "description": "A celebration of Maori and Pacific Island cultures featuring food, craft, and entertainment on Labour Day."
-      },
-      {
-        "eventName": "Auckland Writers Festival",
-        "dateFrom": "2026-05-12",
-        "dateTo": "2026-05-17",
-        "description": "One of the Southern Hemisphere's best-attended book festivals at Aotea Centre, featuring international and local writers across six days."
-      },
-      {
-        "eventName": "New Zealand International Film Festival - Auckland",
-        "dateFrom": "2026-07-30",
-        "dateTo": "2026-08-12",
-        "description": "A major film festival showcasing the best of international and local cinema with premieres and special events."
-      },
-      {
-        "eventName": "Auckland Diwali Festival",
-        "dateFrom": "2026-10-24",
-        "dateTo": "2026-10-25",
-        "description": "A vibrant celebration of Indian culture and the Hindu festival of Diwali, featuring performances, food stalls, and traditional activities."
-      },
-      {
-        "eventName": "Auckland Lantern Festival",
-        "dateFrom": "2026-02-19",
-        "dateTo": "2026-02-22",
-        "description": "A spectacular Lunar New Year celebration with traditional Chinese lanterns, performances, and food celebrating the Year of the Horse."
-      },
-      {
-        "eventName": "Auckland Arts Festival",
-        "dateFrom": "2027-03-04",
-        "dateTo": "2027-03-21",
-        "description": "Te Ahurei Toi o Tamaki Auckland Arts Festival featuring local and international talent across theatre, music, dance, and circus."
-      },
-      {
-        "eventName": "Pasifika Festival",
-        "dateFrom": "2027-03-13",
-        "dateTo": "2027-03-14",
-        "description": "The world's largest Pacific Islands cultural festival at Western Springs Park, celebrating 11 Pacific Island nations with performances, food, and arts."
-      },
-      {
-        "eventName": "Auckland Writers Festival",
-        "dateFrom": "2027-05-11",
-        "dateTo": "2027-05-16",
-        "description": "One of the Southern Hemisphere's best-attended book festivals at Aotea Centre, featuring international and local writers across six days."
-      },
-      {
-        "eventName": "New Zealand International Film Festival - Auckland",
-        "dateFrom": "2027-07-29",
-        "dateTo": "2027-08-11",
-        "description": "A major film festival showcasing the best of international and local cinema with premieres and special events."
-      },
-      {
-        "eventName": "Auckland Diwali Festival",
-        "dateFrom": "2027-10-23",
-        "dateTo": "2027-10-24",
-        "description": "A vibrant celebration of Indian culture and the Hindu festival of Diwali, featuring performances, food stalls, and traditional activities."
-      },
-      {
-        "eventName": "ASB Classic Tennis",
-        "dateFrom": "2026-01-05",
-        "dateTo": "2026-01-17",
-        "description": "Auckland's premier tennis tournament at Manuka Doctor Arena featuring top ATP and WTA players in the lead-up to the Australian Open."
-      },
-      {
-        "eventName": "Auckland Anniversary Day Regatta",
-        "dateFrom": "2026-01-26",
-        "dateTo": "2026-01-26",
-        "description": "The world's largest one-day regatta celebrating Auckland's birthday on the water with hundreds of boats and spectacular harbour racing."
-      },
-      {
-        "eventName": "St Jerome's Laneway Festival",
-        "dateFrom": "2026-02-05",
-        "dateTo": "2026-02-05",
-        "description": "A major music festival at Western Springs Stadium featuring top international and local indie and alternative artists."
-      },
-      {
-        "eventName": "Auckland Comedy Festival",
-        "dateFrom": "2026-04-28",
-        "dateTo": "2026-05-17",
-        "description": "Three weeks of comedy across Auckland venues featuring local and international comedians in stand-up, sketch, and improv."
-      },
-      {
-        "eventName": "Matariki Festival",
-        "dateFrom": "2026-06-19",
-        "dateTo": "2026-06-28",
-        "description": "Celebrations marking Māori New Year with cultural events, performances, and community gatherings across Auckland."
-      },
-      {
-        "eventName": "Auckland Marathon",
-        "dateFrom": "2026-11-01",
-        "dateTo": "2026-11-01",
-        "description": "New Zealand's largest marathon event featuring a scenic course across the Auckland Harbour Bridge with multiple distance options."
-      },
-      {
-        "eventName": "Auckland Santa Parade",
-        "dateFrom": "2026-11-29",
-        "dateTo": "2026-11-29",
-        "description": "Auckland's beloved Christmas parade featuring floats, performances, and Santa Claus through the city centre."
-      },
-      {
-        "eventName": "Synthony Festival",
-        "dateFrom": "2026-12-05",
-        "dateTo": "2026-12-05",
-        "description": "New Zealand's biggest one-day music festival at Auckland Domain featuring electronic dance music with a live orchestra."
-      },
-      {
-        "eventName": "ASB Classic Tennis",
-        "dateFrom": "2027-01-04",
-        "dateTo": "2027-01-16",
-        "description": "Auckland's premier tennis tournament at Manuka Doctor Arena featuring top ATP and WTA players in the lead-up to the Australian Open."
-      },
-      {
-        "eventName": "Auckland Anniversary Day Regatta",
-        "dateFrom": "2027-01-25",
-        "dateTo": "2027-01-25",
-        "description": "The world's largest one-day regatta celebrating Auckland's birthday on the water with hundreds of boats and spectacular harbour racing."
-      },
-      {
-        "eventName": "Auckland Comedy Festival",
-        "dateFrom": "2027-04-27",
-        "dateTo": "2027-05-16",
-        "description": "Three weeks of comedy across Auckland venues featuring local and international comedians in stand-up, sketch, and improv."
-      },
-      {
-        "eventName": "Matariki Festival",
-        "dateFrom": "2027-06-25",
-        "dateTo": "2027-07-04",
-        "description": "Celebrations marking Māori New Year with cultural events, performances, and community gatherings across Auckland."
-      },
-      {
-        "eventName": "Auckland Marathon",
-        "dateFrom": "2027-10-31",
-        "dateTo": "2027-10-31",
-        "description": "New Zealand's largest marathon event featuring a scenic course across the Auckland Harbour Bridge with multiple distance options."
-      },
-      {
-        "eventName": "Auckland Santa Parade",
-        "dateFrom": "2027-11-28",
-        "dateTo": "2027-11-28",
-        "description": "Auckland's beloved Christmas parade featuring floats, performances, and Santa Claus through the city centre."
-      },
-      {
-        "eventName": "Synthony Festival",
-        "dateFrom": "2027-12-04",
-        "dateTo": "2027-12-04",
-        "description": "New Zealand's biggest one-day music festival at Auckland Domain featuring electronic dance music with a live orchestra."
-      },
-      {
-        "eventName": "Auckland Heritage Festival",
-        "dateFrom": "2026-09-26",
-        "dateTo": "2026-10-11",
-        "description": "A celebration of Auckland's heritage with walks, talks, open days, and exhibitions exploring the city's history and architecture."
-      },
-      {
-        "eventName": "Auckland Heritage Festival",
-        "dateFrom": "2027-09-25",
-        "dateTo": "2027-10-10",
-        "description": "A celebration of Auckland's heritage with walks, talks, open days, and exhibitions exploring the city's history and architecture."
-      },
-      {
-        "eventName": "Splore Festival",
-        "dateFrom": "2027-02-19",
-        "dateTo": "2027-02-21",
-        "description": "A boutique music and arts festival at Tāpapakanga Regional Park featuring local and international artists, art installations, and workshops."
-      }
-    ],
-    "Brisbane": [
-      {
-        "eventName": "Brisbane Festival",
-        "dateFrom": "2025-09-05",
-        "dateTo": "2025-09-26",
-        "description": "A major international arts festival featuring theatre, music, dance, and visual arts, culminating in the Riverfire fireworks display."
-      },
-      {
-        "eventName": "NRL Magic Round",
-        "dateFrom": "2025-05-02",
-        "dateTo": "2025-05-04",
-        "description": "A rugby league extravaganza where all NRL matches for the round are played at Suncorp Stadium, attracting fans nationwide."
-      },
-      {
-        "eventName": "Brisbane International Film Festival",
-        "dateFrom": "2025-10-01",
-        "dateTo": "2025-10-11",
-        "description": "Showcasing a curated selection of films from around the world, including premieres and special events."
-      },
-      {
-        "eventName": "Brisbane Comedy Festival",
-        "dateFrom": "2025-02-22",
-        "dateTo": "2025-03-24",
-        "description": "A month-long comedy festival featuring local and international comedians in stand-up, sketch, and improv performances."
-      },
-      {
-        "eventName": "Brisbane Writers Festival",
-        "dateFrom": "2025-09-05",
-        "dateTo": "2025-09-08",
-        "description": "An annual literary festival celebrating books, writing, and ideas with author talks, panel discussions, and workshops."
-      },
-      {
-        "eventName": "Brisbane Asia Pacific Film Festival",
-        "dateFrom": "2025-11-29",
-        "dateTo": "2025-12-08",
-        "description": "Showcasing the best cinema from the Asia Pacific region, including features, documentaries, and short films."
-      },
-      {
-        "eventName": "Brisbane Comedy Festival",
-        "dateFrom": "2026-02-21",
-        "dateTo": "2026-03-23",
-        "description": "Five weeks of comedy across 4 venues with over 130 artists performing stand-up, sketch, and improv."
-      },
-      {
-        "eventName": "World Science Festival Brisbane",
-        "dateFrom": "2026-03-20",
-        "dateTo": "2026-03-29",
-        "description": "The 11th World Science Festival Brisbane exploring life and the universe with talks, performances, and the Australian premiere of Bat Night Market from Taiwan."
-      },
-      {
-        "eventName": "NRL Magic Round",
-        "dateFrom": "2026-05-14",
-        "dateTo": "2026-05-17",
-        "description": "A four-day festival of footy at Suncorp Stadium featuring all 8 NRL Round 11 matches and Women's State of Origin."
-      },
-      {
-        "eventName": "Brisbane Festival",
-        "dateFrom": "2026-09-05",
-        "dateTo": "2026-09-26",
-        "description": "A major international arts festival featuring theatre, music, dance, and visual arts, launching with the spectacular Riverfire fireworks display."
-      },
-      {
-        "eventName": "Brisbane Writers Festival",
-        "dateFrom": "2026-09-04",
-        "dateTo": "2026-09-07",
-        "description": "An annual literary festival celebrating books, writing, and ideas with author talks, panel discussions, and workshops."
-      },
-      {
-        "eventName": "Brisbane International Film Festival",
-        "dateFrom": "2026-10-01",
-        "dateTo": "2026-10-11",
-        "description": "Showcasing a curated selection of films from around the world, including premieres and special events."
-      },
-      {
-        "eventName": "Brisbane Asia Pacific Film Festival",
-        "dateFrom": "2026-11-28",
-        "dateTo": "2026-12-07",
-        "description": "Showcasing the best cinema from the Asia Pacific region, including features, documentaries, and short films."
-      },
-      {
-        "eventName": "Riverfire",
-        "dateFrom": "2026-09-05",
-        "dateTo": "2026-09-05",
-        "description": "Brisbane's most iconic night as Foti Fireworks light up the skyline for a dazzling display launching Brisbane Festival."
-      },
-      {
-        "eventName": "Brisbane Comedy Festival",
+        "eventName": "Elephanta Festival",
         "dateFrom": "2027-02-20",
-        "dateTo": "2027-03-22",
-        "description": "Five weeks of comedy across 4 venues with over 130 artists performing stand-up, sketch, and improv."
+        "dateTo": "2027-02-21",
+        "description": "A classical music and dance festival at the Elephanta Caves UNESCO World Heritage Site, celebrating Indian performing arts against a historic backdrop."
       },
       {
-        "eventName": "World Science Festival Brisbane",
-        "dateFrom": "2027-03-19",
-        "dateTo": "2027-03-28",
-        "description": "World Science Festival Brisbane exploring science, discovery, and wonder with talks, performances, and interactive experiences."
+        "eventName": "Mumbai Craft Beer Festival",
+        "dateFrom": "2027-04-10",
+        "dateTo": "2027-04-11",
+        "description": "India's premier craft beer festival at MMRDA Grounds featuring 60+ breweries, live music, and street food."
       },
       {
-        "eventName": "NRL Magic Round",
-        "dateFrom": "2027-05-13",
-        "dateTo": "2027-05-16",
-        "description": "A four-day festival of footy at Suncorp Stadium featuring all NRL matches for the round."
+        "eventName": "Bandra Festival",
+        "dateFrom": "2027-09-18",
+        "dateTo": "2027-09-20",
+        "description": "Bandra's annual community street festival celebrating the suburb's vibrant culture with music, art, and food."
       },
       {
-        "eventName": "Brisbane Festival",
-        "dateFrom": "2027-09-04",
-        "dateTo": "2027-09-25",
-        "description": "A major international arts festival featuring theatre, music, dance, and visual arts, launching with the spectacular Riverfire fireworks display."
+        "eventName": "Prithvi Theatre Festival",
+        "dateFrom": "2027-11-04",
+        "dateTo": "2027-11-19",
+        "description": "An annual celebration of theatre at the iconic Prithvi Theatre in Juhu, featuring Hindi, Marathi, and English productions."
       },
       {
-        "eventName": "Brisbane Writers Festival",
-        "dateFrom": "2027-09-03",
-        "dateTo": "2027-09-06",
-        "description": "An annual literary festival celebrating books, writing, and ideas with author talks, panel discussions, and workshops."
+        "eventName": "Mumbai Film Festival (MAMI)",
+        "dateFrom": "2027-10-18",
+        "dateTo": "2027-10-25",
+        "description": "The Mumbai Academy of Moving Image's annual film festival showcasing the best of Indian and international cinema with premieres and masterclasses."
       },
       {
-        "eventName": "Brisbane International Film Festival",
-        "dateFrom": "2027-09-30",
-        "dateTo": "2027-10-10",
-        "description": "Showcasing a curated selection of films from around the world, including premieres and special events."
+        "eventName": "Ganesh Chaturthi",
+        "dateFrom": "2027-09-10",
+        "dateTo": "2027-09-20",
+        "description": "Mumbai's most iconic 10-day festival celebrating Lord Ganesha with elaborate public pandals, cultural events, and the spectacular Ganesh Visarjan immersion procession."
+      }
+    ],
+    "Delhi": [
+      {
+        "eventName": "Delhi International Arts Festival",
+        "dateFrom": "2025-11-15",
+        "dateTo": "2025-11-30",
+        "description": "A prestigious multidisciplinary arts festival presenting music, dance, theatre, visual arts, and literature events across the national capital."
       },
       {
-        "eventName": "Brisbane Asia Pacific Film Festival",
-        "dateFrom": "2027-11-27",
-        "dateTo": "2027-12-06",
-        "description": "Showcasing the best cinema from the Asia Pacific region, including features, documentaries, and short films."
+        "eventName": "Surajkund Crafts Mela",
+        "dateFrom": "2025-02-01",
+        "dateTo": "2025-02-16",
+        "description": "One of Asia's largest crafts fairs held in Faridabad near Delhi, showcasing traditional arts, crafts, folk performances, and cuisine from across India and the world."
       },
       {
-        "eventName": "Brisbane International Tennis",
-        "dateFrom": "2026-01-04",
-        "dateTo": "2026-01-11",
-        "description": "A premier ATP and WTA tennis tournament at Queensland Tennis Centre featuring world-class players in the lead-up to the Australian Open."
+        "eventName": "Delhi Book Fair",
+        "dateFrom": "2025-09-14",
+        "dateTo": "2025-09-22",
+        "description": "India's largest book fair at Pragati Maidan, bringing together publishers, authors, and book lovers from across the country."
       },
       {
-        "eventName": "Tour de Brisbane",
-        "dateFrom": "2026-04-19",
-        "dateTo": "2026-04-19",
-        "description": "A major cycling festival with various rides and races through Brisbane's streets, parks, and scenic routes."
+        "eventName": "India International Trade Fair",
+        "dateFrom": "2025-11-14",
+        "dateTo": "2025-11-27",
+        "description": "A major annual trade exposition at Bharat Mandapam showcasing products, innovations, and culture from Indian states and international participants."
       },
       {
-        "eventName": "Brisbane Marathon Festival",
-        "dateFrom": "2026-06-07",
-        "dateTo": "2026-06-07",
-        "description": "A premier running event from Margaret Street to City Botanic Gardens, featuring distances from 2km to the full marathon."
+        "eventName": "Qutb Festival",
+        "dateFrom": "2025-10-25",
+        "dateTo": "2025-10-27",
+        "description": "A classical music and dance festival held against the illuminated backdrop of the Qutb Minar UNESCO World Heritage Site."
       },
       {
-        "eventName": "Abbey Medieval Festival",
+        "eventName": "Surajkund Crafts Mela",
+        "dateFrom": "2026-02-01",
+        "dateTo": "2026-02-16",
+        "description": "The 40th edition of Asia's largest crafts fair near Delhi, spotlighting a featured state's culture along with crafts, performances, and cuisine from across India."
+      },
+      {
+        "eventName": "Delhi International Arts Festival",
+        "dateFrom": "2026-11-14",
+        "dateTo": "2026-11-29",
+        "description": "A premier multidisciplinary arts festival presenting national and international artists in music, dance, theatre, and visual arts across Delhi venues."
+      },
+      {
+        "eventName": "India International Trade Fair",
+        "dateFrom": "2026-11-14",
+        "dateTo": "2026-11-27",
+        "description": "The annual flagship trade exposition at Bharat Mandapam showcasing innovations, products, and culture from Indian states and international participants."
+      },
+      {
+        "eventName": "Qutb Festival",
+        "dateFrom": "2026-10-24",
+        "dateTo": "2026-10-26",
+        "description": "A celebrated classical music and dance festival set against the stunning illuminated backdrop of the Qutb Minar, a UNESCO World Heritage Site."
+      },
+      {
+        "eventName": "Delhi Half Marathon",
+        "dateFrom": "2026-10-18",
+        "dateTo": "2026-10-18",
+        "description": "One of the world's top road running events attracting elite international athletes and thousands of amateur runners through the streets of Delhi."
+      },
+      {
+        "eventName": "Holi Celebrations at Lodi Garden",
+        "dateFrom": "2026-03-22",
+        "dateTo": "2026-03-22",
+        "description": "Delhi's vibrant Holi festival with community celebrations at Lodi Garden and across the city, featuring colours, music, and traditional sweets."
+      },
+      {
+        "eventName": "Monsoon Music Festival",
         "dateFrom": "2026-07-10",
         "dateTo": "2026-07-12",
-        "description": "The 35th annual medieval festival at The Abbey Place, Caboolture, featuring jousting tournaments, reenactments, and medieval entertainment."
+        "description": "A popular outdoor music festival at Jawaharlal Nehru Stadium celebrating the monsoon season with live performances by top Indian artists."
       },
       {
-        "eventName": "Ekka - Royal Queensland Show",
-        "dateFrom": "2026-08-08",
-        "dateTo": "2026-08-16",
-        "description": "Queensland's largest annual event at Brisbane Showgrounds featuring agricultural displays, rides, showbags, food, and entertainment."
+        "eventName": "Delhi Food & Music Festival",
+        "dateFrom": "2026-09-04",
+        "dateTo": "2026-09-06",
+        "description": "A three-day festival at Jawaharlal Nehru Stadium bringing together the best of Delhi's street food culture with live music from across genres."
       },
       {
-        "eventName": "Paniyiri Greek Festival",
-        "dateFrom": "2026-05-23",
-        "dateTo": "2026-05-24",
-        "description": "Australia's longest-running Greek Festival celebrating its 50th anniversary at Musgrave Park with food, music, and cultural performances."
+        "eventName": "Surajkund Crafts Mela",
+        "dateFrom": "2027-02-01",
+        "dateTo": "2027-02-16",
+        "description": "Asia's largest crafts fair showcasing traditional arts, crafts, folk performances, and cuisine from India and partner countries."
       },
       {
-        "eventName": "Brisbane International Tennis",
-        "dateFrom": "2027-01-03",
-        "dateTo": "2027-01-10",
-        "description": "A premier ATP and WTA tennis tournament at Queensland Tennis Centre featuring world-class players in the lead-up to the Australian Open."
-      },
-      {
-        "eventName": "Tour de Brisbane",
-        "dateFrom": "2027-04-18",
-        "dateTo": "2027-04-18",
-        "description": "A major cycling festival with various rides and races through Brisbane's streets, parks, and scenic routes."
-      },
-      {
-        "eventName": "Brisbane Marathon Festival",
-        "dateFrom": "2027-06-06",
-        "dateTo": "2027-06-06",
-        "description": "A premier running event from Margaret Street to City Botanic Gardens, featuring distances from 2km to the full marathon."
-      },
-      {
-        "eventName": "Abbey Medieval Festival",
+        "eventName": "Monsoon Music Festival",
         "dateFrom": "2027-07-09",
         "dateTo": "2027-07-11",
-        "description": "The annual medieval festival at The Abbey Place, Caboolture, featuring jousting tournaments, reenactments, and medieval entertainment."
+        "description": "An outdoor music festival at Jawaharlal Nehru Stadium celebrating the monsoon with live performances by leading Indian artists."
       },
       {
-        "eventName": "Ekka - Royal Queensland Show",
-        "dateFrom": "2027-08-07",
-        "dateTo": "2027-08-15",
-        "description": "Queensland's largest annual event at Brisbane Showgrounds featuring agricultural displays, rides, showbags, food, and entertainment."
-      }
-    ],
-    "Perth": [
-      {
-        "eventName": "Perth Festival",
-        "dateFrom": "2025-02-07",
-        "dateTo": "2025-03-01",
-        "description": "Australia's longest-running cultural festival, offering a diverse program of music, theatre, dance, literature, and visual arts."
+        "eventName": "Delhi Food & Music Festival",
+        "dateFrom": "2027-09-03",
+        "dateTo": "2027-09-05",
+        "description": "A three-day festival celebrating Delhi's street food culture with live music performances from across genres."
       },
       {
-        "eventName": "Fringe World Festival",
-        "dateFrom": "2025-01-16",
-        "dateTo": "2025-02-15",
-        "description": "One of the largest fringe festivals globally, featuring a vast array of performances including comedy, cabaret, theatre, and street arts."
+        "eventName": "Qutb Festival",
+        "dateFrom": "2027-10-23",
+        "dateTo": "2027-10-25",
+        "description": "A classical music and dance festival set against the illuminated Qutb Minar, celebrating Indian performing arts in a stunning historical setting."
       },
       {
-        "eventName": "Sculpture by the Sea, Cottesloe",
-        "dateFrom": "2025-03-06",
-        "dateTo": "2025-03-23",
-        "description": "An annual outdoor sculpture exhibition along Cottesloe Beach, showcasing works from Australian and international artists."
+        "eventName": "Delhi Half Marathon",
+        "dateFrom": "2027-10-17",
+        "dateTo": "2027-10-17",
+        "description": "One of the world's top road running events attracting elite and amateur runners through Delhi's streets."
       },
       {
-        "eventName": "Revelation Perth International Film Festival",
-        "dateFrom": "2025-07-03",
-        "dateTo": "2025-07-13",
-        "description": "A showcase of independent cinema, featuring a diverse selection of films, documentaries, and short films."
-      },
-      {
-        "eventName": "Perth Comedy Festival",
-        "dateFrom": "2025-04-22",
-        "dateTo": "2025-05-19",
-        "description": "A month-long comedy festival featuring local and international comedians in stand-up, sketch, and improv performances."
-      },
-      {
-        "eventName": "Fringe World Festival",
-        "dateFrom": "2026-01-21",
-        "dateTo": "2026-02-15",
-        "description": "The world's third-largest Fringe festival featuring comedy, cabaret, circus, music, theatre, and street arts across Perth venues including Fringe Town."
-      },
-      {
-        "eventName": "Perth Festival",
-        "dateFrom": "2026-02-06",
-        "dateTo": "2026-03-01",
-        "description": "Australia's longest-running international arts festival showcasing Aboriginal culture, international premieres, and diverse arts programming."
-      },
-      {
-        "eventName": "Sculpture by the Sea, Cottesloe",
-        "dateFrom": "2026-03-06",
-        "dateTo": "2026-03-23",
-        "description": "The 21st annual outdoor sculpture exhibition at Cottesloe Beach, featuring 70+ sculptures from Australian and international artists attracting 230,000 visitors."
-      },
-      {
-        "eventName": "Perth Comedy Festival",
-        "dateFrom": "2026-04-21",
-        "dateTo": "2026-05-18",
-        "description": "A month-long comedy festival at the Astor Theatre and Mount Lawley venues featuring local and international comedians."
-      },
-      {
-        "eventName": "Revelation Perth International Film Festival",
-        "dateFrom": "2026-07-02",
-        "dateTo": "2026-07-12",
-        "description": "A showcase of independent cinema, featuring a diverse selection of films, documentaries, and short films."
-      },
-      {
-        "eventName": "Perth Royal Show",
-        "dateFrom": "2026-09-26",
-        "dateTo": "2026-10-03",
-        "description": "Western Australia's largest annual community event featuring agricultural displays, entertainment, carnival rides, and showbags."
-      },
-      {
-        "eventName": "Fringe World Festival",
-        "dateFrom": "2027-01-20",
-        "dateTo": "2027-02-14",
-        "description": "The world's third-largest Fringe festival featuring comedy, cabaret, circus, music, theatre, and street arts across Perth venues."
-      },
-      {
-        "eventName": "Perth Festival",
-        "dateFrom": "2027-02-05",
-        "dateTo": "2027-02-28",
-        "description": "Australia's longest-running international arts festival showcasing Aboriginal culture, international premieres, and diverse arts programming."
-      },
-      {
-        "eventName": "Sculpture by the Sea, Cottesloe",
-        "dateFrom": "2027-03-05",
-        "dateTo": "2027-03-22",
-        "description": "The 22nd annual outdoor sculpture exhibition at Cottesloe Beach, featuring sculptures from Australian and international artists."
-      },
-      {
-        "eventName": "Perth Comedy Festival",
-        "dateFrom": "2027-04-20",
-        "dateTo": "2027-05-17",
-        "description": "A month-long comedy festival at the Astor Theatre and Mount Lawley venues featuring local and international comedians."
-      },
-      {
-        "eventName": "Revelation Perth International Film Festival",
-        "dateFrom": "2027-07-01",
-        "dateTo": "2027-07-11",
-        "description": "A showcase of independent cinema, featuring a diverse selection of films, documentaries, and short films."
-      },
-      {
-        "eventName": "Perth Royal Show",
-        "dateFrom": "2027-09-25",
-        "dateTo": "2027-10-02",
-        "description": "Western Australia's largest annual community event featuring agricultural displays, entertainment, carnival rides, and showbags."
-      },
-      {
-        "eventName": "Manjimup Truffle Festival",
-        "dateFrom": "2026-06-27",
-        "dateTo": "2026-06-28",
-        "description": "Celebrating Western Australia's prized black truffle at Fonty's Pool with truffle hunting, cooking demonstrations, and gourmet feasts."
-      },
-      {
-        "eventName": "CinefestOZ Film Festival",
-        "dateFrom": "2026-08-26",
-        "dateTo": "2026-08-30",
-        "description": "Australia's premier destination film festival across Busselton, Margaret River, and Bunbury with premieres, Q&As, and Australia's richest film prize."
-      },
-      {
-        "eventName": "Perth Craft Beer Festival",
-        "dateFrom": "2026-11-20",
-        "dateTo": "2026-11-21",
-        "description": "Western Australia's largest craft beer celebration featuring local and national breweries, food, and live entertainment."
-      },
-      {
-        "eventName": "Perth Cup Day",
-        "dateFrom": "2027-01-01",
-        "dateTo": "2027-01-01",
-        "description": "New Year's Day racing at Ascot Racecourse featuring the Group 2 Perth Cup, La Trice Classic, and Summer Scorcher."
-      },
-      {
-        "eventName": "Manjimup Truffle Festival",
-        "dateFrom": "2027-06-26",
-        "dateTo": "2027-06-27",
-        "description": "Celebrating Western Australia's prized black truffle at Fonty's Pool with truffle hunting, cooking demonstrations, and gourmet feasts."
-      },
-      {
-        "eventName": "CinefestOZ Film Festival",
-        "dateFrom": "2027-08-25",
-        "dateTo": "2027-08-29",
-        "description": "Australia's premier destination film festival across Busselton, Margaret River, and Bunbury with premieres, Q&As, and Australia's richest film prize."
-      },
-      {
-        "eventName": "Perth Craft Beer Festival",
-        "dateFrom": "2027-11-19",
-        "dateTo": "2027-11-20",
-        "description": "Western Australia's largest craft beer celebration featuring local and national breweries, food, and live entertainment."
-      },
-      {
-        "eventName": "Christmas Pageant Perth",
-        "dateFrom": "2026-12-05",
-        "dateTo": "2026-12-05",
-        "description": "Perth's annual Christmas parade through the city centre with floats, performers, and Santa Claus."
-      },
-      {
-        "eventName": "Christmas Pageant Perth",
-        "dateFrom": "2027-12-04",
-        "dateTo": "2027-12-04",
-        "description": "Perth's annual Christmas parade through the city centre with floats, performers, and Santa Claus."
-      }
-    ],
-    "Adelaide": [
-      {
-        "eventName": "Adelaide Festival",
-        "dateFrom": "2025-02-28",
-        "dateTo": "2025-03-15",
-        "description": "A premier arts festival offering a rich program of theatre, music, dance, and visual arts from renowned international and local artists."
-      },
-      {
-        "eventName": "Adelaide Fringe",
-        "dateFrom": "2025-02-14",
-        "dateTo": "2025-03-15",
-        "description": "The largest open-access arts festival in the Southern Hemisphere, featuring thousands of performances across various genres and venues."
-      },
-      {
-        "eventName": "SALA Festival",
-        "dateFrom": "2025-08-01",
-        "dateTo": "2025-08-31",
-        "description": "South Australia's largest visual arts festival, showcasing the work of local artists in exhibitions, workshops, and events."
-      },
-      {
-        "eventName": "OzAsia Festival",
-        "dateFrom": "2025-09-25",
-        "dateTo": "2025-10-11",
-        "description": "A celebration of Asian arts and culture, featuring performances, exhibitions, and events from across the region."
-      },
-      {
-        "eventName": "Adelaide Film Festival",
-        "dateFrom": "2025-10-16",
-        "dateTo": "2025-10-26",
-        "description": "Showcasing a diverse selection of Australian and international films, including features, documentaries, and shorts."
-      },
-      {
-        "eventName": "Adelaide Writers' Week",
-        "dateFrom": "2025-03-01",
-        "dateTo": "2025-03-06",
-        "description": "An annual literary festival featuring talks, panel discussions, and readings by acclaimed authors and thinkers."
-      },
-      {
-        "eventName": "Adelaide Fringe",
-        "dateFrom": "2026-02-20",
-        "dateTo": "2026-03-22",
-        "description": "Australia's biggest arts festival and the world's second-largest Fringe, featuring 7,000+ artists and 1,300+ events across 31 days and nights."
-      },
-      {
-        "eventName": "Adelaide Festival",
-        "dateFrom": "2026-02-28",
-        "dateTo": "2026-03-15",
-        "description": "A premier arts festival with the Adelaide Biennial of Australian Art, offering theatre, music, dance, and visual arts from renowned artists."
-      },
-      {
-        "eventName": "Adelaide Writers' Week",
-        "dateFrom": "2026-02-28",
-        "dateTo": "2026-03-05",
-        "description": "An annual literary festival featuring talks, panel discussions, and readings by acclaimed authors and thinkers."
-      },
-      {
-        "eventName": "WOMADelaide",
-        "dateFrom": "2026-03-06",
-        "dateTo": "2026-03-09",
-        "description": "A world music and dance festival in Botanic Park featuring international artists, workshops, and cultural experiences."
-      },
-      {
-        "eventName": "SALA Festival",
-        "dateFrom": "2026-08-01",
-        "dateTo": "2026-08-31",
-        "description": "South Australia's largest visual arts festival, showcasing the work of local artists in exhibitions, workshops, and events."
-      },
-      {
-        "eventName": "OzAsia Festival",
-        "dateFrom": "2026-09-24",
-        "dateTo": "2026-10-10",
-        "description": "A celebration of Asian arts and culture, featuring performances, exhibitions, and events from across the region."
-      },
-      {
-        "eventName": "Adelaide Film Festival",
-        "dateFrom": "2026-10-15",
-        "dateTo": "2026-10-25",
-        "description": "Showcasing a diverse selection of Australian and international films, including features, documentaries, and shorts."
-      },
-      {
-        "eventName": "Adelaide Cabaret Festival",
-        "dateFrom": "2026-06-05",
-        "dateTo": "2026-06-20",
-        "description": "The world's premier cabaret festival featuring international and local artists in intimate performances."
-      },
-      {
-        "eventName": "Adelaide Fringe",
-        "dateFrom": "2027-02-19",
-        "dateTo": "2027-03-21",
-        "description": "Australia's biggest arts festival and the world's second-largest Fringe, featuring thousands of performances across various genres."
-      },
-      {
-        "eventName": "Adelaide Festival",
-        "dateFrom": "2027-02-27",
-        "dateTo": "2027-03-14",
-        "description": "A premier arts festival offering theatre, music, dance, and visual arts from renowned international and local artists."
-      },
-      {
-        "eventName": "Adelaide Writers' Week",
-        "dateFrom": "2027-02-27",
-        "dateTo": "2027-03-04",
-        "description": "An annual literary festival featuring talks, panel discussions, and readings by acclaimed authors and thinkers."
-      },
-      {
-        "eventName": "WOMADelaide",
-        "dateFrom": "2027-03-05",
-        "dateTo": "2027-03-08",
-        "description": "A world music and dance festival in Botanic Park featuring international artists, workshops, and cultural experiences."
-      },
-      {
-        "eventName": "SALA Festival",
-        "dateFrom": "2027-08-01",
-        "dateTo": "2027-08-31",
-        "description": "South Australia's largest visual arts festival, showcasing the work of local artists in exhibitions, workshops, and events."
-      },
-      {
-        "eventName": "OzAsia Festival",
-        "dateFrom": "2027-09-23",
-        "dateTo": "2027-10-09",
-        "description": "A celebration of Asian arts and culture, featuring performances, exhibitions, and events from across the region."
-      },
-      {
-        "eventName": "Adelaide Film Festival",
-        "dateFrom": "2027-10-14",
-        "dateTo": "2027-10-24",
-        "description": "Showcasing a diverse selection of Australian and international films, including features, documentaries, and shorts."
-      },
-      {
-        "eventName": "Adelaide Cabaret Festival",
-        "dateFrom": "2027-06-04",
-        "dateTo": "2027-06-19",
-        "description": "The world's premier cabaret festival featuring international and local artists in intimate performances."
-      },
-      {
-        "eventName": "Santos Tour Down Under",
-        "dateFrom": "2026-01-16",
-        "dateTo": "2026-01-25",
-        "description": "The UCI WorldTour season opener featuring the world's best cycling teams and the Festival of Cycling with street parties and live music."
-      },
-      {
-        "eventName": "Laneway Festival Adelaide",
-        "dateFrom": "2026-02-06",
-        "dateTo": "2026-02-06",
-        "description": "A major music festival featuring top international and local indie artists including Chappell Roan, PinkPantheress, and more."
-      },
-      {
-        "eventName": "Tasting Australia",
-        "dateFrom": "2026-04-24",
-        "dateTo": "2026-05-03",
-        "description": "A celebration of South Australian food and wine with masterclasses, dinners, and culinary experiences across the state."
-      },
-      {
-        "eventName": "Adelaide Guitar Festival",
-        "dateFrom": "2026-05-07",
-        "dateTo": "2026-05-17",
-        "description": "The most significant celebration of the guitar in the southern hemisphere, featuring everything from country to classical."
-      },
-      {
-        "eventName": "Feast Festival",
-        "dateFrom": "2026-11-01",
-        "dateTo": "2026-11-30",
-        "description": "Adelaide's LGBTQIA+ queer arts and cultural festival during Pridevember, celebrating diversity and inclusivity."
-      },
-      {
-        "eventName": "Adelaide Christmas Pageant",
-        "dateFrom": "2026-11-14",
-        "dateTo": "2026-11-14",
-        "description": "Australia's largest Christmas pageant featuring elaborate floats, performers, and Father Christmas through Adelaide streets."
-      },
-      {
-        "eventName": "Carols by Candlelight Adelaide",
-        "dateFrom": "2026-12-13",
-        "dateTo": "2026-12-13",
-        "description": "A festive community event at Elder Park featuring Christmas carols, performances, and fireworks."
-      },
-      {
-        "eventName": "Santos Tour Down Under",
-        "dateFrom": "2027-01-15",
-        "dateTo": "2027-01-24",
-        "description": "The UCI WorldTour season opener featuring the world's best cycling teams and the Festival of Cycling with street parties and live music."
-      },
-      {
-        "eventName": "Tasting Australia",
-        "dateFrom": "2027-04-23",
-        "dateTo": "2027-05-02",
-        "description": "A celebration of South Australian food and wine with masterclasses, dinners, and culinary experiences across the state."
-      },
-      {
-        "eventName": "Adelaide Guitar Festival",
-        "dateFrom": "2027-05-06",
-        "dateTo": "2027-05-16",
-        "description": "The most significant celebration of the guitar in the southern hemisphere, featuring everything from country to classical."
-      },
-      {
-        "eventName": "Feast Festival",
-        "dateFrom": "2027-11-01",
-        "dateTo": "2027-11-30",
-        "description": "Adelaide's LGBTQIA+ queer arts and cultural festival during Pridevember, celebrating diversity and inclusivity."
-      },
-      {
-        "eventName": "Adelaide Christmas Pageant",
+        "eventName": "Delhi International Arts Festival",
         "dateFrom": "2027-11-13",
-        "dateTo": "2027-11-13",
-        "description": "Australia's largest Christmas pageant featuring elaborate floats, performers, and Father Christmas through Adelaide streets."
+        "dateTo": "2027-11-28",
+        "description": "A premier multidisciplinary arts festival presenting national and international performers in music, dance, theatre, and visual arts."
       },
       {
-        "eventName": "Carols by Candlelight Adelaide",
-        "dateFrom": "2027-12-12",
-        "dateTo": "2027-12-12",
-        "description": "A festive community event at Elder Park featuring Christmas carols, performances, and fireworks."
+        "eventName": "India International Trade Fair",
+        "dateFrom": "2027-11-14",
+        "dateTo": "2027-11-27",
+        "description": "The flagship annual trade exposition showcasing Indian and international innovations, products, and culture at Bharat Mandapam."
       }
     ],
-    "Wellington": [
+    "Bangalore": [
       {
-        "eventName": "New Zealand Festival of the Arts",
-        "dateFrom": "2025-02-21",
-        "dateTo": "2025-03-15",
-        "description": "The nation's largest celebration of contemporary arts and culture, featuring a diverse range of performances and exhibitions across various venues in Wellington."
+        "eventName": "Bangalore International Film Festival (BIFFES)",
+        "dateFrom": "2025-02-20",
+        "dateTo": "2025-02-27",
+        "description": "Karnataka's premier film festival presenting a curated selection of Indian and international films, retrospectives, and conversations with filmmakers."
       },
       {
-        "eventName": "Wellington Jazz Festival",
-        "dateFrom": "2025-06-05",
-        "dateTo": "2025-06-09",
-        "description": "A five-day festival showcasing local and international jazz musicians in concerts, workshops, and community events."
+        "eventName": "Bengaluru Tech Summit",
+        "dateFrom": "2025-11-19",
+        "dateTo": "2025-11-21",
+        "description": "India's flagship technology summit bringing together global tech leaders, startups, and investors to discuss innovation, policy, and the future of technology."
       },
       {
-        "eventName": "Wellington on a Plate",
-        "dateFrom": "2025-08-01",
-        "dateTo": "2025-08-16",
-        "description": "A culinary festival celebrating the city's food and beverage industry with special menus, events, and culinary experiences."
+        "eventName": "Karaga Festival",
+        "dateFrom": "2025-04-12",
+        "dateTo": "2025-04-13",
+        "description": "One of Bangalore's oldest and most unique festivals, a vibrant street procession honouring the goddess Draupadi that winds through the old city before dawn."
       },
       {
-        "eventName": "CubaDupa",
-        "dateFrom": "2025-03-28",
-        "dateTo": "2025-03-29",
-        "description": "A vibrant street festival in Wellington's Cuba Street, featuring music, dance, street performers, and food stalls."
+        "eventName": "Bengaluru International Arts Festival",
+        "dateFrom": "2025-12-12",
+        "dateTo": "2025-12-14",
+        "description": "A grand classical music and dance festival held at the Palace Grounds, showcasing legendary Indian performing artists over three evenings."
       },
       {
-        "eventName": "Wellington Pasifika Festival",
-        "dateFrom": "2025-01-18",
-        "dateTo": "2025-01-19",
-        "description": "A celebration of Pacific Island culture with traditional performances, food stalls, and arts and crafts."
+        "eventName": "Flower Show at Lalbagh",
+        "dateFrom": "2025-01-26",
+        "dateTo": "2025-02-02",
+        "description": "A spectacular horticultural exhibition at Lalbagh Botanical Garden during Republic Day week, featuring stunning floral displays and themed arrangements."
       },
       {
-        "eventName": "Wellington Pasifika Festival",
-        "dateFrom": "2026-01-17",
-        "dateTo": "2026-01-18",
-        "description": "A celebration of Pacific Island culture with traditional performances, food stalls, and arts and crafts."
+        "eventName": "Bangalore International Film Festival (BIFFES)",
+        "dateFrom": "2026-02-19",
+        "dateTo": "2026-02-26",
+        "description": "Karnataka's premier film festival presenting curated Indian and international films, masterclasses, and filmmaker conversations across multiple venues."
       },
       {
-        "eventName": "New Zealand Festival of the Arts",
-        "dateFrom": "2026-02-24",
-        "dateTo": "2026-03-15",
-        "description": "Aotearoa New Zealand's largest celebration of contemporary arts and culture featuring diverse performances and exhibitions across Wellington."
+        "eventName": "Bengaluru Tech Summit",
+        "dateFrom": "2026-11-18",
+        "dateTo": "2026-11-20",
+        "description": "India's flagship technology summit at Palace Grounds featuring global tech leaders, startup showcases, and discussions on the future of innovation."
       },
       {
-        "eventName": "CubaDupa",
-        "dateFrom": "2026-03-28",
-        "dateTo": "2026-03-29",
-        "description": "New Zealand's largest free outdoor arts and music festival on Cuba Street, featuring local and international artists including the first international act from Melbourne."
+        "eventName": "Flower Show at Lalbagh",
+        "dateFrom": "2026-01-26",
+        "dateTo": "2026-02-01",
+        "description": "A spectacular Republic Day horticultural exhibition at Lalbagh Botanical Garden featuring elaborate floral displays and themed arrangements."
       },
       {
-        "eventName": "Wellington Jazz Festival",
-        "dateFrom": "2026-06-04",
-        "dateTo": "2026-06-08",
-        "description": "Over 100 gigs featuring soul, funk, jazz, fusion, and rhythm and blues from international and local talents."
+        "eventName": "Bengaluru International Arts Festival",
+        "dateFrom": "2026-12-11",
+        "dateTo": "2026-12-13",
+        "description": "A grand classical music and dance festival at Palace Grounds showcasing legendary Indian performing artists and emerging talent."
       },
       {
-        "eventName": "New Zealand International Film Festival - Wellington",
-        "dateFrom": "2026-08-13",
-        "dateTo": "2026-08-26",
-        "description": "A major film festival at the Embassy Theatre showcasing the best of international and local cinema."
+        "eventName": "Startup Mahakumbh",
+        "dateFrom": "2026-03-18",
+        "dateTo": "2026-03-20",
+        "description": "India's largest startup ecosystem event hosted in Bangalore, bringing together founders, investors, mentors, and policymakers from across the country."
       },
       {
-        "eventName": "Wellington on a Plate",
-        "dateFrom": "2026-08-01",
+        "eventName": "Karaga Festival",
+        "dateFrom": "2026-04-05",
+        "dateTo": "2026-04-06",
+        "description": "One of Bangalore's oldest festivals, a vibrant pre-dawn street procession honouring the goddess Draupadi winding through the old city."
+      },
+      {
+        "eventName": "Bengaluru International Yoga Festival",
+        "dateFrom": "2026-06-21",
+        "dateTo": "2026-06-22",
+        "description": "A celebration of International Yoga Day at Cubbon Park with mass yoga sessions, workshops, and wellness events led by renowned yoga practitioners."
+      },
+      {
+        "eventName": "Independence Day Cultural Festival",
+        "dateFrom": "2026-08-15",
         "dateTo": "2026-08-16",
-        "description": "A culinary festival celebrating Wellington's food and beverage industry with special menus, events, and Beervana."
+        "description": "Bangalore's Independence Day celebrations featuring cultural performances, heritage walks, and patriotic events across the city."
       },
       {
-        "eventName": "World of Wearable Art Awards",
-        "dateFrom": "2026-09-24",
-        "dateTo": "2026-10-11",
-        "description": "A spectacular show celebrating wearable art with theatrical performances and cutting-edge designs from around the world."
+        "eventName": "Bangalore International Film Festival (BIFFES)",
+        "dateFrom": "2027-02-18",
+        "dateTo": "2027-02-25",
+        "description": "Karnataka's premier film festival presenting curated Indian and international films, retrospectives, and conversations with filmmakers."
       },
       {
-        "eventName": "Wellington Pasifika Festival",
-        "dateFrom": "2027-01-16",
+        "eventName": "Karaga Festival",
+        "dateFrom": "2027-04-24",
+        "dateTo": "2027-04-25",
+        "description": "Bangalore's ancient Karaga festival, a vibrant pre-dawn street procession honouring the goddess Draupadi through the city's old neighbourhoods."
+      },
+      {
+        "eventName": "Bengaluru International Yoga Festival",
+        "dateFrom": "2027-06-21",
+        "dateTo": "2027-06-22",
+        "description": "International Yoga Day celebrations at Cubbon Park with mass yoga sessions, masterclasses, and wellness workshops."
+      },
+      {
+        "eventName": "Bengaluru Tech Summit",
+        "dateFrom": "2027-11-17",
+        "dateTo": "2027-11-19",
+        "description": "India's flagship technology summit bringing together global tech leaders and innovators to discuss the future of technology and startups."
+      },
+      {
+        "eventName": "Bengaluru International Arts Festival",
+        "dateFrom": "2027-12-10",
+        "dateTo": "2027-12-12",
+        "description": "A grand classical music and dance festival showcasing legendary Indian performing artists over three evenings at Palace Grounds."
+      }
+    ],
+    "Chennai": [
+      {
+        "eventName": "Chennai Music Season (Margazhi Festival)",
+        "dateFrom": "2025-12-15",
+        "dateTo": "2026-01-15",
+        "description": "The world's largest cultural event of its kind, a month-long festival of Carnatic classical music and Bharatanatyam dance performances across hundreds of venues in the city."
+      },
+      {
+        "eventName": "Chennai International Film Festival",
+        "dateFrom": "2025-01-08",
+        "dateTo": "2025-01-15",
+        "description": "One of South India's premier film festivals, screening the best of Tamil and international cinema and honouring contributions to the film industry."
+      },
+      {
+        "eventName": "Pongal Festival",
+        "dateFrom": "2025-01-14",
+        "dateTo": "2025-01-17",
+        "description": "Tamil Nadu's most important harvest festival celebrated over four days with traditional rituals, colourful kolam designs, sugarcane, and sweet pongal rice preparations."
+      },
+      {
+        "eventName": "Chennai Marathon",
+        "dateFrom": "2025-01-12",
+        "dateTo": "2025-01-12",
+        "description": "One of South India's largest marathon events, drawing thousands of runners along a scenic coastal course through the city."
+      },
+      {
+        "eventName": "Natyanjali Dance Festival",
+        "dateFrom": "2025-02-26",
+        "dateTo": "2025-03-01",
+        "description": "A classical dance festival honouring Lord Nataraja, with Bharatanatyam and other classical dance performances held at the Chidambaram Nataraja temple."
+      },
+      {
+        "eventName": "Chennai Music Season (Margazhi Festival)",
+        "dateFrom": "2026-12-15",
+        "dateTo": "2027-01-15",
+        "description": "The world's largest classical music festival, a month-long celebration of Carnatic music and Bharatanatyam dance with thousands of performances across Chennai."
+      },
+      {
+        "eventName": "Chennai International Film Festival",
+        "dateFrom": "2026-01-07",
+        "dateTo": "2026-01-14",
+        "description": "South India's premier film festival screening the best of Tamil and international cinema, with retrospectives, premieres, and filmmaker discussions."
+      },
+      {
+        "eventName": "Pongal Festival",
+        "dateFrom": "2026-01-14",
+        "dateTo": "2026-01-17",
+        "description": "Tamil Nadu's most celebrated harvest festival, a four-day celebration with traditional rituals, kolam competitions, and community feasts."
+      },
+      {
+        "eventName": "Natyanjali Dance Festival",
+        "dateFrom": "2026-02-25",
+        "dateTo": "2026-03-01",
+        "description": "A classical dance festival at the Chidambaram Nataraja temple, honouring Lord Nataraja with Bharatanatyam and other classical dance performances."
+      },
+      {
+        "eventName": "Chennai Book Fair",
+        "dateFrom": "2026-01-06",
+        "dateTo": "2026-01-20",
+        "description": "One of Asia's largest book fairs at YMCA Grounds, Chennai, attracting millions of visitors with thousands of publishers, authors, and book stalls."
+      },
+      {
+        "eventName": "Chennai Marathon",
+        "dateFrom": "2026-01-11",
+        "dateTo": "2026-01-11",
+        "description": "One of South India's largest marathon events, drawing thousands of runners along a scenic coastal course through the city."
+      },
+      {
+        "eventName": "Tamil New Year (Puthandu)",
+        "dateFrom": "2026-04-14",
+        "dateTo": "2026-04-14",
+        "description": "Tamil Nadu's vibrant New Year celebration with traditional rituals, kolam art, temple visits, and festive meals enjoyed by families across Chennai."
+      },
+      {
+        "eventName": "Marina Beach Music Festival",
+        "dateFrom": "2026-07-25",
+        "dateTo": "2026-07-26",
+        "description": "A popular outdoor music festival on the world's second-longest urban beach, featuring leading Tamil and national music artists."
+      },
+      {
+        "eventName": "Navarathri Golu Festival",
+        "dateFrom": "2026-10-09",
+        "dateTo": "2026-10-18",
+        "description": "Chennai's beloved 9-night Navarathri festival with elaborately decorated doll displays (golu), classical music performances, and community celebrations."
+      },
+      {
+        "eventName": "Chennai International Film Festival",
+        "dateFrom": "2027-01-06",
+        "dateTo": "2027-01-13",
+        "description": "South India's premier film festival showcasing Tamil and international cinema with screenings, retrospectives, and filmmaker conversations."
+      },
+      {
+        "eventName": "Pongal Festival",
+        "dateFrom": "2027-01-14",
         "dateTo": "2027-01-17",
-        "description": "A celebration of Pacific Island culture with traditional performances, food stalls, and arts and crafts."
+        "description": "Tamil Nadu's beloved four-day harvest festival with traditional rituals, kolam art, sugarcane offerings, and community celebrations."
       },
       {
-        "eventName": "New Zealand Festival of the Arts",
-        "dateFrom": "2027-02-23",
-        "dateTo": "2027-03-14",
-        "description": "Aotearoa New Zealand's largest celebration of contemporary arts and culture featuring diverse performances and exhibitions across Wellington."
+        "eventName": "Chennai Book Fair",
+        "dateFrom": "2027-01-05",
+        "dateTo": "2027-01-19",
+        "description": "One of Asia's largest book fairs attracting millions of visitors with publishers, authors, and book stalls from across India and internationally."
       },
       {
-        "eventName": "CubaDupa",
-        "dateFrom": "2027-03-27",
-        "dateTo": "2027-03-28",
-        "description": "New Zealand's largest free outdoor arts and music festival on Cuba Street, featuring local and international artists."
+        "eventName": "Tamil New Year (Puthandu)",
+        "dateFrom": "2027-04-14",
+        "dateTo": "2027-04-14",
+        "description": "Tamil Nadu's New Year celebration with traditional rituals, kolam art, temple visits, and festive family gatherings across Chennai."
       },
       {
-        "eventName": "Wellington Jazz Festival",
-        "dateFrom": "2027-06-03",
-        "dateTo": "2027-06-07",
-        "description": "Over 100 gigs featuring soul, funk, jazz, fusion, and rhythm and blues from international and local talents."
+        "eventName": "Marina Beach Music Festival",
+        "dateFrom": "2027-07-24",
+        "dateTo": "2027-07-25",
+        "description": "An outdoor music festival on Marina Beach featuring Tamil and national artists across multiple stages."
       },
       {
-        "eventName": "New Zealand International Film Festival - Wellington",
-        "dateFrom": "2027-08-12",
-        "dateTo": "2027-08-25",
-        "description": "A major film festival at the Embassy Theatre showcasing the best of international and local cinema."
+        "eventName": "Navarathri Golu Festival",
+        "dateFrom": "2027-09-29",
+        "dateTo": "2027-10-08",
+        "description": "Chennai's cherished 9-night Navarathri festival with decorated golu doll displays, classical music concerts, and community celebrations."
+      }
+    ],
+    "Kolkata": [
+      {
+        "eventName": "Durga Puja Festival",
+        "dateFrom": "2025-10-01",
+        "dateTo": "2025-10-05",
+        "description": "Kolkata's grandest festival and a UNESCO Intangible Cultural Heritage, featuring thousands of elaborately decorated pandals, cultural events, and the immersion of Durga idols."
       },
       {
-        "eventName": "Wellington on a Plate",
-        "dateFrom": "2027-08-01",
-        "dateTo": "2027-08-15",
-        "description": "A culinary festival celebrating Wellington's food and beverage industry with special menus, events, and Beervana."
+        "eventName": "Kolkata International Film Festival",
+        "dateFrom": "2025-11-07",
+        "dateTo": "2025-11-14",
+        "description": "One of Asia's most prominent film festivals, showcasing the finest Indian and international cinema across multiple city venues."
       },
       {
-        "eventName": "World of Wearable Art Awards",
-        "dateFrom": "2027-09-23",
-        "dateTo": "2027-10-10",
-        "description": "A spectacular show celebrating wearable art with theatrical performances and cutting-edge designs from around the world."
+        "eventName": "Kolkata Book Fair",
+        "dateFrom": "2025-01-29",
+        "dateTo": "2025-02-09",
+        "description": "The world's largest non-trade book fair, held annually at Central Park, Salt Lake, attracting millions of visitors and thousands of publishers from India and abroad."
       },
       {
-        "eventName": "NZ International Comedy Festival - Wellington",
-        "dateFrom": "2026-04-27",
+        "eventName": "Dover Lane Music Conference",
+        "dateFrom": "2025-01-22",
+        "dateTo": "2025-01-26",
+        "description": "One of India's most prestigious Hindustani classical music festivals, held annually in Kolkata, featuring legendary vocalists and instrumentalists."
+      },
+      {
+        "eventName": "Poush Mela",
+        "dateFrom": "2025-12-23",
+        "dateTo": "2025-12-25",
+        "description": "A traditional rural fair in Shantiniketan, West Bengal, established by Rabindranath Tagore, featuring Baul folk music, handicrafts, and Bengali culture."
+      },
+      {
+        "eventName": "Durga Puja Festival",
+        "dateFrom": "2026-10-19",
+        "dateTo": "2026-10-23",
+        "description": "Kolkata's magnificent Durga Puja, a UNESCO Intangible Cultural Heritage, with thousands of themed pandals, cultural performances, and the grand immersion procession."
+      },
+      {
+        "eventName": "Kolkata International Film Festival",
+        "dateFrom": "2026-11-06",
+        "dateTo": "2026-11-13",
+        "description": "One of Asia's most prominent film festivals showcasing the finest Indian and international cinema with retrospectives and special screenings."
+      },
+      {
+        "eventName": "Kolkata Book Fair",
+        "dateFrom": "2026-01-28",
+        "dateTo": "2026-02-08",
+        "description": "The world's largest non-trade book fair at Central Park, Salt Lake, attracting millions of readers and publishers from India and around the world."
+      },
+      {
+        "eventName": "Dover Lane Music Conference",
+        "dateFrom": "2026-01-21",
+        "dateTo": "2026-01-25",
+        "description": "India's most prestigious Hindustani classical music conference, featuring legendary masters and emerging soloists in an intimate night-long format."
+      },
+      {
+        "eventName": "Rabindra Jayanti",
+        "dateFrom": "2026-05-09",
+        "dateTo": "2026-05-09",
+        "description": "Kolkata's grand celebration of Rabindranath Tagore's birthday, featuring dance, music, and poetry performances at Rabindra Sarani, Jorasanko Thakur Bari, and across the city."
+      },
+      {
+        "eventName": "Rath Yatra",
+        "dateFrom": "2026-06-24",
+        "dateTo": "2026-07-02",
+        "description": "Kolkata's spectacular Rath Yatra chariot festival, second only to Puri's, with massive decorated chariots pulled by thousands of devotees through the city's streets."
+      },
+      {
+        "eventName": "Kolkata Monsoon Music Festival",
+        "dateFrom": "2026-08-01",
+        "dateTo": "2026-08-02",
+        "description": "An outdoor music festival celebrating the monsoon season with performances by leading Indian classical and contemporary artists at the Maidan."
+      },
+      {
+        "eventName": "Poush Mela",
+        "dateFrom": "2026-12-23",
+        "dateTo": "2026-12-25",
+        "description": "A traditional fair in Shantiniketan established by Rabindranath Tagore, featuring Baul folk music, handicrafts, and Bengali cultural heritage."
+      },
+      {
+        "eventName": "Kolkata Book Fair",
+        "dateFrom": "2027-01-27",
+        "dateTo": "2027-02-07",
+        "description": "The world's largest non-trade book fair attracting millions of visitors with publishers, authors, and booksellers from India and internationally."
+      },
+      {
+        "eventName": "Dover Lane Music Conference",
+        "dateFrom": "2027-01-20",
+        "dateTo": "2027-01-24",
+        "description": "India's most prestigious Hindustani classical music conference featuring legendary masters and emerging soloists."
+      },
+      {
+        "eventName": "Rabindra Jayanti",
+        "dateFrom": "2027-05-08",
+        "dateTo": "2027-05-08",
+        "description": "Kolkata's annual celebration of Rabindranath Tagore's birthday with dance, music, and poetry events across the city."
+      },
+      {
+        "eventName": "Rath Yatra",
+        "dateFrom": "2027-07-14",
+        "dateTo": "2027-07-22",
+        "description": "Kolkata's magnificent Rath Yatra chariot festival with decorated chariots and thousands of devotees in a grand procession through the city."
+      },
+      {
+        "eventName": "Durga Puja Festival",
+        "dateFrom": "2027-10-09",
+        "dateTo": "2027-10-13",
+        "description": "Kolkata's grand Durga Puja festival, a UNESCO Intangible Cultural Heritage, with spectacular pandals, art installations, and the immersion of goddess idols."
+      },
+      {
+        "eventName": "Kolkata International Film Festival",
+        "dateFrom": "2027-11-05",
+        "dateTo": "2027-11-12",
+        "description": "One of Asia's most prominent film festivals presenting Indian and international cinema to audiences across Kolkata."
+      },
+      {
+        "eventName": "Poush Mela",
+        "dateFrom": "2027-12-23",
+        "dateTo": "2027-12-25",
+        "description": "Shantiniketan's beloved annual fair established by Tagore, featuring Baul folk music, handlooms, crafts, and Bengali cultural heritage."
+      }
+    ],
+    "Jaipur": [
+      {
+        "eventName": "Jaipur Literature Festival",
+        "dateFrom": "2025-01-30",
+        "dateTo": "2025-02-03",
+        "description": "The world's largest free literary festival, held at the iconic Diggi Palace, bringing together hundreds of authors, thinkers, politicians, and artists from around the world."
+      },
+      {
+        "eventName": "Elephant Festival",
+        "dateFrom": "2025-03-13",
+        "dateTo": "2025-03-13",
+        "description": "A colourful Holi celebration unique to Jaipur featuring decorated elephants, folk performances, tug-of-war contests, and the royal procession through the city."
+      },
+      {
+        "eventName": "Jaipur Kite Festival",
+        "dateFrom": "2025-01-14",
+        "dateTo": "2025-01-14",
+        "description": "A spectacular celebration of Makar Sankranti with thousands of kites filling the Jaipur sky, kite-flying competitions, and evening celebrations."
+      },
+      {
+        "eventName": "Teej Festival",
+        "dateFrom": "2025-07-29",
+        "dateTo": "2025-07-29",
+        "description": "A vibrant festival celebrating the monsoon season, featuring traditional processions with decorated idols, folk music, dance, and women in colourful dress."
+      },
+      {
+        "eventName": "Jaipur Walled City Festival",
+        "dateFrom": "2025-02-20",
+        "dateTo": "2025-02-22",
+        "description": "A cultural festival celebrating the heritage of Jaipur's UNESCO-listed walled city with art installations, heritage walks, music, and crafts."
+      },
+      {
+        "eventName": "Jaipur Literature Festival",
+        "dateFrom": "2026-01-29",
+        "dateTo": "2026-02-02",
+        "description": "The world's largest free literary festival at Diggi Palace, featuring hundreds of acclaimed authors, speakers, and artists from across the globe."
+      },
+      {
+        "eventName": "Jaipur Kite Festival",
+        "dateFrom": "2026-01-14",
+        "dateTo": "2026-01-14",
+        "description": "Jaipur's beloved Makar Sankranti celebration with thousands of kites in the sky over the Pink City, kite-flying competitions, and festivities."
+      },
+      {
+        "eventName": "Elephant Festival",
+        "dateFrom": "2026-03-02",
+        "dateTo": "2026-03-02",
+        "description": "Jaipur's unique Holi celebration featuring decorated elephants, folk music, tug-of-war, polo, and the royal procession through the city."
+      },
+      {
+        "eventName": "Jaipur Walled City Festival",
+        "dateFrom": "2026-02-19",
+        "dateTo": "2026-02-21",
+        "description": "A cultural festival celebrating Jaipur's UNESCO-listed walled city with art, heritage walks, classical music, and traditional crafts."
+      },
+      {
+        "eventName": "Teej Festival",
+        "dateFrom": "2026-08-17",
+        "dateTo": "2026-08-17",
+        "description": "Jaipur's vibrant monsoon festival with traditional processions, folk music and dance, and women celebrating in traditional Rajasthani attire."
+      },
+      {
+        "eventName": "Jaipur Heritage International Festival",
+        "dateFrom": "2026-04-10",
+        "dateTo": "2026-04-12",
+        "description": "A celebration of Jaipur's UNESCO World Heritage walled city with art installations, heritage tours, folk performances, and Rajasthani cuisine."
+      },
+      {
+        "eventName": "Pink City Marathon",
+        "dateFrom": "2026-05-03",
+        "dateTo": "2026-05-03",
+        "description": "Jaipur's annual marathon through the heritage streets of the Pink City, drawing thousands of runners and international participants."
+      },
+      {
+        "eventName": "Rajasthan International Folk Festival (RIFF)",
+        "dateFrom": "2026-10-15",
+        "dateTo": "2026-10-19",
+        "description": "A world-renowned folk music festival held at Mehrangarh Fort, Jodhpur (near Jaipur), bringing together folk musicians from Rajasthan and around the world."
+      },
+      {
+        "eventName": "Jaipur Diwali Mela",
+        "dateFrom": "2026-10-28",
+        "dateTo": "2026-11-01",
+        "description": "Jaipur's spectacular Diwali celebrations with the entire Pink City illuminated, fireworks, cultural performances, and bustling bazaars."
+      },
+      {
+        "eventName": "Jaipur Walled City Festival",
+        "dateFrom": "2026-12-05",
+        "dateTo": "2026-12-07",
+        "description": "A winter cultural festival in Jaipur's UNESCO-listed walled city with heritage walks, classical music, crafts markets, and folk performances."
+      },
+      {
+        "eventName": "Jaipur Literature Festival",
+        "dateFrom": "2027-01-28",
+        "dateTo": "2027-02-01",
+        "description": "The world's largest free literary festival at Diggi Palace, uniting hundreds of writers, thinkers, and artists from around the world."
+      },
+      {
+        "eventName": "Jaipur Kite Festival",
+        "dateFrom": "2027-01-14",
+        "dateTo": "2027-01-14",
+        "description": "Jaipur's iconic Makar Sankranti kite-flying festival with colourful kites filling the skies over the Pink City and competitions throughout the day."
+      },
+      {
+        "eventName": "Elephant Festival",
+        "dateFrom": "2027-03-20",
+        "dateTo": "2027-03-20",
+        "description": "A celebrated Holi festival in Jaipur featuring decorated elephants, folk performances, and a royal procession through the walled city."
+      },
+      {
+        "eventName": "Jaipur Heritage International Festival",
+        "dateFrom": "2027-04-09",
+        "dateTo": "2027-04-11",
+        "description": "A heritage arts festival celebrating Jaipur's UNESCO World Heritage walled city with installations, folk performances, and Rajasthani cuisine."
+      },
+      {
+        "eventName": "Pink City Marathon",
+        "dateFrom": "2027-05-02",
+        "dateTo": "2027-05-02",
+        "description": "Jaipur's annual marathon through the heritage streets of the Pink City attracting thousands of runners."
+      },
+      {
+        "eventName": "Teej Festival",
+        "dateFrom": "2027-08-07",
+        "dateTo": "2027-08-07",
+        "description": "Jaipur's beloved monsoon festival with colourful processions, folk music and dance, and women in traditional Rajasthani attire."
+      },
+      {
+        "eventName": "Rajasthan International Folk Festival (RIFF)",
+        "dateFrom": "2027-10-14",
+        "dateTo": "2027-10-18",
+        "description": "A celebrated folk music festival at Mehrangarh Fort featuring musicians from Rajasthan and around the world under a full moon."
+      },
+      {
+        "eventName": "Jaipur Diwali Mela",
+        "dateFrom": "2027-10-17",
+        "dateTo": "2027-10-21",
+        "description": "Jaipur's magnificent Diwali festival with the Pink City illuminated, fireworks, cultural performances, and festive bazaars."
+      }
+    ],
+    "Hyderabad": [
+      {
+        "eventName": "Hyderabad Literary Festival",
+        "dateFrom": "2025-01-17",
+        "dateTo": "2025-01-19",
+        "description": "A celebrated annual literary festival bringing together eminent authors, poets, and thinkers for discussions, readings, and cultural events."
+      },
+      {
+        "eventName": "Numaish (All India Industrial Exhibition)",
+        "dateFrom": "2025-01-01",
+        "dateTo": "2025-02-15",
+        "description": "Asia's longest-running industrial exhibition held annually in Hyderabad, showcasing products and crafts from across India alongside entertainment and food."
+      },
+      {
+        "eventName": "Hyderabad International Film Festival",
+        "dateFrom": "2025-02-01",
+        "dateTo": "2025-02-07",
+        "description": "A prominent film festival presenting curated Indian and international films, with a focus on Telugu cinema alongside world cinema."
+      },
+      {
+        "eventName": "Bonalu Festival",
+        "dateFrom": "2025-07-13",
+        "dateTo": "2025-07-27",
+        "description": "A significant Telangana folk festival honouring the goddess Mahakali, featuring vibrant processions, traditional music, and offerings at temples across the city."
+      },
+      {
+        "eventName": "Deccan Festival",
+        "dateFrom": "2025-02-20",
+        "dateTo": "2025-02-24",
+        "description": "A cultural festival celebrating the rich Deccani heritage with classical music, Qawwali, folk performances, handicrafts, and traditional Hyderabadi cuisine."
+      },
+      {
+        "eventName": "Hyderabad Literary Festival",
+        "dateFrom": "2026-01-16",
+        "dateTo": "2026-01-18",
+        "description": "An annual gathering of eminent authors, poets, and thinkers for literary discussions, readings, and cultural conversations."
+      },
+      {
+        "eventName": "Numaish (All India Industrial Exhibition)",
+        "dateFrom": "2026-01-01",
+        "dateTo": "2026-02-14",
+        "description": "Asia's longest-running industrial exhibition showcasing products, crafts, and innovations from across India alongside entertainment and street food."
+      },
+      {
+        "eventName": "Bonalu Festival",
+        "dateFrom": "2026-07-19",
+        "dateTo": "2026-08-02",
+        "description": "Telangana's vibrant folk festival honoring the goddess Mahakali with colourful processions, folk music, traditional dance, and temple celebrations."
+      },
+      {
+        "eventName": "Deccan Festival",
+        "dateFrom": "2026-02-19",
+        "dateTo": "2026-02-23",
+        "description": "A cultural celebration of Deccani heritage with Qawwali, classical music, folk performances, artisan crafts, and traditional Hyderabadi cuisine."
+      },
+      {
+        "eventName": "Hyderabad International Film Festival",
+        "dateFrom": "2026-01-31",
+        "dateTo": "2026-02-06",
+        "description": "A prominent film festival presenting Indian and international films with a focus on Telugu cinema, retrospectives, and filmmaker discussions."
+      },
+      {
+        "eventName": "Hyderabad Literary Festival",
+        "dateFrom": "2027-01-15",
+        "dateTo": "2027-01-17",
+        "description": "An annual literary festival uniting authors, poets, and thinkers for discussions, readings, and cultural events."
+      },
+      {
+        "eventName": "Bonalu Festival",
+        "dateFrom": "2027-08-08",
+        "dateTo": "2027-08-22",
+        "description": "Telangana's colourful Bonalu folk festival honouring the goddess Mahakali with vibrant processions, music, and temple festivities across the city."
+      },
+      {
+        "eventName": "Deccan Festival",
+        "dateFrom": "2027-02-18",
+        "dateTo": "2027-02-22",
+        "description": "A festival celebrating Hyderabad's rich Deccani heritage with Qawwali nights, classical performances, traditional crafts, and authentic cuisine."
+      },
+      {
+        "eventName": "Hyderabad Tech Fest",
+        "dateFrom": "2026-04-17",
+        "dateTo": "2026-04-19",
+        "description": "Hyderabad's premier technology and innovation festival at HICC, showcasing startups, AI and robotics demonstrations, and talks by global tech leaders."
+      },
+      {
+        "eventName": "Hyderabad Food Festival",
+        "dateFrom": "2026-05-15",
         "dateTo": "2026-05-17",
-        "description": "Three weeks of comedy across Wellington venues featuring local and international comedians in stand-up, sketch, and improv."
+        "description": "A three-day food festival celebrating Hyderabad's iconic cuisine, from biryani to haleem, with renowned chefs, cooking competitions, and cultural performances."
       },
       {
-        "eventName": "Wellington Wine and Food Festival",
-        "dateFrom": "2026-05-08",
-        "dateTo": "2026-05-10",
-        "description": "A celebration of Wellington's renowned food and wine scene with tastings, masterclasses, and culinary events."
+        "eventName": "Hyderabad Heritage Week",
+        "dateFrom": "2026-09-18",
+        "dateTo": "2026-09-27",
+        "description": "A week-long celebration of Hyderabad's rich cultural heritage with monument open days, heritage walks, photography exhibitions, and classical performances."
       },
       {
-        "eventName": "Wellington Christmas in the Quarters",
-        "dateFrom": "2026-11-28",
-        "dateTo": "2026-12-20",
-        "description": "Four weekends of Christmas magic across Wellington's quarters featuring markets, performances, and festive activities."
+        "eventName": "Hyderabad Half Marathon",
+        "dateFrom": "2026-10-04",
+        "dateTo": "2026-10-04",
+        "description": "One of South India's premier road running events, attracting thousands of runners through Hyderabad's iconic streets."
       },
       {
-        "eventName": "Wellington New Year's Eve",
-        "dateFrom": "2026-12-31",
-        "dateTo": "2026-12-31",
-        "description": "Wellington's waterfront New Year's Eve celebrations with live music, entertainment, and fireworks at midnight."
+        "eventName": "Hyderabad Tech Fest",
+        "dateFrom": "2027-04-16",
+        "dateTo": "2027-04-18",
+        "description": "Hyderabad's technology and innovation festival showcasing AI, startups, robotics, and global tech leadership at HICC."
       },
       {
-        "eventName": "NZ International Comedy Festival - Wellington",
-        "dateFrom": "2027-04-26",
+        "eventName": "Hyderabad Food Festival",
+        "dateFrom": "2027-05-14",
         "dateTo": "2027-05-16",
-        "description": "Three weeks of comedy across Wellington venues featuring local and international comedians in stand-up, sketch, and improv."
+        "description": "A celebration of Hyderabad's iconic cuisine with renowned chefs, cooking competitions, and cultural performances."
       },
       {
-        "eventName": "Wellington Wine and Food Festival",
-        "dateFrom": "2027-05-07",
-        "dateTo": "2027-05-09",
-        "description": "A celebration of Wellington's renowned food and wine scene with tastings, masterclasses, and culinary events."
+        "eventName": "Hyderabad Heritage Week",
+        "dateFrom": "2027-09-17",
+        "dateTo": "2027-09-26",
+        "description": "A week celebrating Hyderabad's cultural heritage with monument open days, heritage walks, and classical performances."
       },
       {
-        "eventName": "Wellington Christmas in the Quarters",
-        "dateFrom": "2027-11-27",
-        "dateTo": "2027-12-19",
-        "description": "Four weekends of Christmas magic across Wellington's quarters featuring markets, performances, and festive activities."
-      },
-      {
-        "eventName": "Wellington New Year's Eve",
-        "dateFrom": "2027-12-31",
-        "dateTo": "2027-12-31",
-        "description": "Wellington's waterfront New Year's Eve celebrations with live music, entertainment, and fireworks at midnight."
+        "eventName": "Hyderabad Half Marathon",
+        "dateFrom": "2027-10-03",
+        "dateTo": "2027-10-03",
+        "description": "South India's premier road running event attracting thousands of runners through Hyderabad's historic streets."
       }
     ]
   }

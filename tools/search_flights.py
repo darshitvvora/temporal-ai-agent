@@ -199,6 +199,19 @@ def generate_smart_flights(origin: str, destination: str) -> list:
             {"name": "Virgin Australia", "code": "VA"},
             {"name": "Air New Zealand", "code": "NZ"},
         ],
+        "domestic_india": [
+            {"name": "IndiGo", "code": "6E"},
+            {"name": "Air India", "code": "AI"},
+            {"name": "SpiceJet", "code": "SG"},
+            {"name": "Vistara", "code": "UK"},
+        ],
+        "india_international": [
+            {"name": "Air India", "code": "AI"},
+            {"name": "IndiGo", "code": "6E"},
+            {"name": "Emirates", "code": "EK"},
+            {"name": "Singapore Airlines", "code": "SQ"},
+            {"name": "British Airways", "code": "BA"},
+        ],
         "international": [
             {"name": "American Airlines", "code": "AA"},
             {"name": "United Airlines", "code": "UA"},
@@ -215,41 +228,38 @@ def generate_smart_flights(origin: str, destination: str) -> list:
 
     # Australia/NZ cities
     anz_cities = [
-        "sydney",
-        "melbourne",
-        "syd",
-        "mel",
-        "auckland",
-        "akl",
-        "wellington",
-        "wlg",
-        "brisbane",
-        "bne",
-        "perth",
-        "per",
+        "sydney", "melbourne", "syd", "mel", "auckland", "akl",
+        "wellington", "wlg", "brisbane", "bne", "perth", "per",
     ]
     # US cities
     us_cities = [
-        "los angeles",
-        "lax",
-        "san francisco",
-        "sfo",
-        "new york",
-        "nyc",
-        "jfk",
-        "chicago",
-        "ord",
-        "miami",
-        "mia",
+        "los angeles", "lax", "san francisco", "sfo", "new york",
+        "nyc", "jfk", "chicago", "ord", "miami", "mia",
+    ]
+    # India cities
+    india_cities = [
+        "mumbai", "bom", "delhi", "del", "bangalore", "bengaluru", "blr",
+        "chennai", "maa", "kolkata", "ccu", "jaipur", "jai",
+        "hyderabad", "hyd",
     ]
 
     is_origin_anz = any(city in origin_lower for city in anz_cities)
     is_dest_anz = any(city in dest_lower for city in anz_cities)
     is_origin_us = any(city in origin_lower for city in us_cities)
     is_dest_us = any(city in dest_lower for city in us_cities)
+    is_origin_india = any(city in origin_lower for city in india_cities)
+    is_dest_india = any(city in dest_lower for city in india_cities)
 
     # Determine airline pool and base price
-    if (is_origin_us and is_dest_anz) or (is_origin_anz and is_dest_us):
+    if is_origin_india and is_dest_india:
+        # India domestic
+        airline_pool = airlines_by_region["domestic_india"]
+        base_price = random.randint(60, 180)
+    elif is_origin_india or is_dest_india:
+        # India international
+        airline_pool = airlines_by_region["india_international"]
+        base_price = random.randint(500, 1200)
+    elif (is_origin_us and is_dest_anz) or (is_origin_anz and is_dest_us):
         # Trans-Pacific routes
         airline_pool = airlines_by_region["international"]
         base_price = random.randint(1200, 1800)
@@ -286,11 +296,11 @@ def generate_smart_flights(origin: str, destination: str) -> list:
 
         # Price variation (cheaper airlines get lower prices)
         price_multiplier = 1.0
-        if "Southwest" in airline["name"] or "Jetstar" in airline["name"]:
+        if "Southwest" in airline["name"] or "Jetstar" in airline["name"] or "SpiceJet" in airline["name"]:
             price_multiplier = 0.7
-        elif "Virgin" in airline["name"]:
+        elif "Virgin" in airline["name"] or "IndiGo" in airline["name"]:
             price_multiplier = 0.85
-        elif "Singapore" in airline["name"]:
+        elif "Singapore" in airline["name"] or "Emirates" in airline["name"] or "British Airways" in airline["name"]:
             price_multiplier = 1.2
 
         # Add some random variation
