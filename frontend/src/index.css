@@ -1,53 +1,54 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-*,
-html,
-body {
+@layer base {
+  * {
     box-sizing: border-box;
-}
+  }
 
-html {
-    height: 100vh;
-    width: 100vw;
-}
-
-body {
-    font-family: Inter, sans-serif;
-    position: relative;
+  html, body {
     height: 100%;
     width: 100%;
-}
+  }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-titles,
-labels {
-    font-family: Poppins, sans-serif;
-}
+  body {
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
 
-/* example if you want it in index.css or a separate .css */
-.corner {
-    width: 3em;
-    height: 3em;
-}
-.corner a {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+  }
+
+  #root {
     height: 100%;
+  }
 }
-.corner img {
-    width: 2em;
-    height: 2em;
-    object-fit: contain;
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: #e4e4e7 transparent;
+  }
+  .dark .scrollbar-thin {
+    scrollbar-color: #1e2535 transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 4px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: #e4e4e7;
+    border-radius: 9999px;
+  }
+  .dark .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: #1e2535;
+  }
 }

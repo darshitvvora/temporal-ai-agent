@@ -94,7 +94,7 @@ async def get_conversation_history():
         try:
             conversation_history = await asyncio.wait_for(
                 handle.query("get_conversation_history"),
-                timeout=5,  # Timeout after 5 seconds
+                timeout=20,  # Timeout after 5 seconds
             )
             return conversation_history
         except asyncio.TimeoutError:
