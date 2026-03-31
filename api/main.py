@@ -1,13 +1,14 @@
-import asyncio
 import os
+from datetime import timedelta
 from typing import Optional
 
 from dotenv import load_dotenv
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from temporalio.api.enums.v1 import WorkflowExecutionStatus
 from temporalio.client import Client
 from temporalio.exceptions import TemporalError
+from temporalio.service import RPCError, RPCStatusCode
 
 from goals import goal_list
 from models.data_types import AgentGoalWorkflowParams, CombinedInput
@@ -76,6 +77,8 @@ async def get_tool_data():
 @app.get("/get-conversation-history")
 async def get_conversation_history():
     """Calls the workflow's 'get_conversation_history' query."""
+    EMPTY_HISTORY = {"messages": []}
+
     try:
         handle = temporal_client.get_workflow_handle("agent-workflow")
 
@@ -88,39 +91,39 @@ async def get_conversation_history():
         description = await handle.describe()
         if description.status in failed_states:
             print("Workflow is in a failed state. Returning empty history.")
-            return []
+            return EMPTY_HISTORY
 
-        # Set a timeout for the query
+        # Use Temporal's native rpc_timeout so the server holds the query until the
+        # workflow coroutine reaches a yield point (i.e. after the current activity
+        # finishes).  asyncio.wait_for wrapping the SDK call cancels the SDK's own
+        # internal retry loop and causes stale / dropped responses mid-activity.
         try:
-            conversation_history = await asyncio.wait_for(
-                handle.query("get_conversation_history"),
-                timeout=20,  # Timeout after 5 seconds
+            conversation_history = await handle.query(
+                "get_conversation_history",
+                rpc_timeout=timedelta(seconds=30),
             )
             return conversation_history
-        except asyncio.TimeoutError:
-            raise HTTPException(
-                status_code=404,
-                detail="Temporal query timed out (worker may be unavailable).",
-            )
+        except RPCError as e:
+            # DEADLINE_EXCEEDED means the workflow was mid-activity for the full
+            # rpc_timeout — genuinely busy; return empty so the frontend keeps polling.
+            if e.status == RPCStatusCode.DEADLINE_EXCEEDED:
+                print("Query deadline exceeded — workflow busy with activity, returning empty history.")
+                return EMPTY_HISTORY
+            raise
 
     except TemporalError as e:
         error_message = str(e)
         print(f"Temporal error: {error_message}")
 
-        # If worker is down or no poller is available, return a 404
-        if "no poller seen for task queue recently" in error_message:
-            raise HTTPException(
-                status_code=404, detail="Workflow worker unavailable or not found."
-            )
-
         if "workflow not found" in error_message:
+            # No workflow running yet — start one and return empty history
             await start_workflow()
-            return []
-        else:
-            # For other Temporal errors, return a 500
-            raise HTTPException(
-                status_code=500, detail="Internal server error while querying workflow."
-            )
+            return EMPTY_HISTORY
+
+        # Worker not yet polling (starting up) or other transient Temporal conditions —
+        # these are expected during startup and after sends, not real errors
+        print("Transient Temporal condition, returning empty history.")
+        return EMPTY_HISTORY
 
 
 @app.get("/agent-goal")

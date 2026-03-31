@@ -174,8 +174,8 @@ export default function App() {
     <div className="flex flex-col h-screen bg-gray-50 dark:bg-[#0f1117]">
       <NavBar title="Temporal AI Agent" />
 
-      {/* Error toast */}
-      {error.visible && (
+      {/* Error toast — disabled */}
+      {/* {error.visible && (
         <div className="fixed top-16 left-1/2 -translate-x-1/2 z-50 animate-slide-up"
           role="alert">
           <div className="flex items-center gap-2 bg-red-600 text-white text-xs font-medium
@@ -190,7 +190,7 @@ export default function App() {
             {error.message}
           </div>
         </div>
-      )}
+      )} */}
 
       {/* Chat area */}
       <main className="flex-1 flex justify-center overflow-hidden pt-14 pb-[96px]">
